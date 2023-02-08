@@ -1,5 +1,5 @@
 ## Concept | 
-* [Idea & Concept](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
+* [Idea & Concept](https://github.com/MrSmarto/BLOKTECH23/wiki/Idea-&-Concept)
 * [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
 * [Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
 * [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
