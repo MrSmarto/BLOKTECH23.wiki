@@ -23,6 +23,6 @@
 * [Client-side Component](https://github.com/MrSmarto/BLOKTECH23/wiki/Client-side-Component)
 
 ## Meta | 
-* [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
-* [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
-* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
+* [Feedback](https://github.com/MrSmarto/BLOKTECH23/wiki/Feedback)
+* [Process](https://github.com/MrSmarto/BLOKTECH23/wiki/Process)
+* [Resources](https://github.com/MrSmarto/BLOKTECH23/wiki/Resources)
