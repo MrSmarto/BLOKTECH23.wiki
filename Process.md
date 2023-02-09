@@ -1,8 +1,8 @@
-## Week 1 | Backend-end Development
+## # **Week 1 | Backend-end Development**
 
-De opdrachten die we in de eerste les hebben gemaakt.
-<img width="913" alt="Screenshot 2023-02-09 at 17 08 23" src="https://user-images.githubusercontent.com/118122875/217869286-85e3c5d7-fb82-47c1-894e-e9bb37b81ddd.png">
-<img width="903" alt="Screenshot 2023-02-09 at 17 08 44" src="https://user-images.githubusercontent.com/118122875/217869297-a60de0ba-1e9a-4eaa-a431-035003cc0cc3.png">
+De opdrachten die we in de eerste les hebben gemaakt.<br>
+<img width="500" alt="Screenshot 2023-02-09 at 17 08 23" src="https://user-images.githubusercontent.com/118122875/217869286-85e3c5d7-fb82-47c1-894e-e9bb37b81ddd.png">
+<img width="500" alt="Screenshot 2023-02-09 at 17 08 44" src="https://user-images.githubusercontent.com/118122875/217869297-a60de0ba-1e9a-4eaa-a431-035003cc0cc3.png">
 
 * [mkdir = maak een mapje] 
 * [ls = laat een lijst zien]
