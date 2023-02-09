@@ -7,7 +7,7 @@ De opdrachten die we in de eerste les hebben gemaakt.<br>
 
 <img width="500" alt="Screenshot 2023-02-09 at 17 08 44" src="https://user-images.githubusercontent.com/118122875/217869297-a60de0ba-1e9a-4eaa-a431-035003cc0cc3.png"><br>
 
-**Belangrijke inputs die ik heb gebruikt tijdens deze les: **
+**Belangrijke inputs die ik heb gebruikt tijdens deze les:**
 
 * [mkdir = maak een mapje] 
 * [ls = laat een lijst zien]
