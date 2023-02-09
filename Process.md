@@ -31,4 +31,9 @@ In deze eerste les zijn we geintroduceerd aan het CLI(Terminal). Via de CLI hebb
 <li> 2. git add </li>
 <li> 3. git Commit </li>
 <li> 4. git Push </li>
-</ul>
+</ul><br>
+
+CLI = Command line Interfact<br>
+Deze commands worden er gebruikt. 
+<img width="1137" alt="Screenshot 2023-02-09 at 17 25 41" src="https://user-images.githubusercontent.com/118122875/217876036-5e34a3e2-2393-4df3-8ad8-ba72915199e1.png">
+
