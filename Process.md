@@ -24,3 +24,11 @@ De opdrachten die we in de eerste les hebben gemaakt.<br>
 ## **Week 1 | Front-end Development**
 
 ## **Week 1 | Project-tech**
+
+In deze eerste les zijn we geintroduceerd aan het CLI(Terminal). Via de CLI hebben we homebrew gedownload en vervolgens daarme "Git" gedownload. Git gaan we gebruiken om met meerdere personen aan een project te kunnen werken ook wel een "version control" programma. Tijdens het gebruik van Git gebruiken we voornamelijk 4 codes: 
+<ul>
+<li> 1. git pull </li>
+<li> 2. git add </li>
+<li> 3. git Commit </li>
+<li> 4. git Push </li>
+</ul>
