@@ -3,6 +3,7 @@
 * [ls = laat een lijst zien]
 * [cd = ga naar een map]
 * [touch = maak een bestand aan]
+* [git branch]
 * [git add .]
 * [git status]
 * [git commit -m 'Dit het bericht']
