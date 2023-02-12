@@ -6,11 +6,11 @@ Mijn idee voor project tech is om een website te maken over anime. Op deze websi
 Het zou tof zijn als een gebruiker ook naar bepaalde anime series kan 'ZOEKEN'. Daarvoor moet een speler naar de volgende informatie kunnen zoeken.<br>
 
 
-*Naam
-*Genre
-*hoeveelheid episode's
-<ul>Populair
-<ul>Recent toegevoegd
+**Naam
+**Genre
+**hoeveelheid episode's
+**Populair
+**Recent toegevoegd
 /li
 
 
