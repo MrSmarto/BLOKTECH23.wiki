@@ -6,12 +6,8 @@ Vanuit mijn verzonnen concept moet ik 5 job stories opstellen. Deze job stories 
 
 ## Mijn JOB STORIES
 
-1. 
-
-2.
- 
-3.
- 
-4.
-
-5.  
+1. When ........., I want to ........., So i can .......... <br>
+2. When ........., I want to ........., So i can .......... <br>
+3. When ........., I want to ........., So i can .......... <br>
+4. When ........., I want to ........., So i can .......... <br>
+5. When ........., I want to ........., So i can .......... <br> 
