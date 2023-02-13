@@ -4,7 +4,14 @@ Naam: Anime Smart - HBO STUDIO'S
 
 <img width="200" alt="logo van mijn project" src="https://user-images.githubusercontent.com/118122875/218448690-2c578300-93d5-4236-865e-14b83a1c9312.png">
 
-Mijn idee voor project tech is om een website te maken over anime. Op deze website kan je verschillende anime series vinden die je interessant vindt om te kijken. Het doel van deze site is om de gebruiker te MATCHEN aan een nieuwe anime serie. Deze serie kan je dan 'LIKEN' om later terug te kunnen kijken op je device. Je moet natuurlijk wel een eigen profiel 'REGISTEREN' hebben waar de GELIKEDE anime series worden opgeslagen.<br>
+Mijn idee voor project tech is om een website te maken over anime. Op deze website kan je verschillende anime series vinden die je interessant vindt om te kijken. Het doel van deze site is om de gebruiker te MATCHEN aan een nieuwe anime serie. Deze serie kan je dan 'LIKEN' om later terug te kunnen kijken op je device. Je moet natuurlijk wel een eigen profiel 'REGISTEREN' hebben waar de GELIKEDE anime series worden opgeslagen. Zodra je inlogt kan je anime series LIKEN.
+
+## Features
+
+1. Liken
+2. Registeren (mocht er genoeg tijd voor zijn)
+3. Login (mocht er genoeg tijd voor zijn)
+4. Alleen kunnen liken als je bent ingelogd (mocht er nog genoeg tijd zijn)
 
 Het zou tof zijn als een gebruiker ook naar bepaalde anime series kan 'ZOEKEN'. Daarvoor moet een speler naar de volgende informatie kunnen zoeken.
 
