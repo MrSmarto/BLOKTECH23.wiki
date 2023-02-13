@@ -22,7 +22,7 @@ Ik heb ook voor het eerst met markdown gewerkt. Dit begrijp ik eigenlijk nu al b
 
 In week twee moesten wij opzoek gaan naar populaire repositories op Github. Om onderzoek te doen naar hoe zo'n populaire readme is opgebouwd.
 
-Ik kwam op de volgende ideeen:
+Ik kwam op de volgende repositories:
 
 1. [chatGPT] (https://github.com/f/awesome-chatgpt-prompts)
 2. [30 days JS] (https://github.com/Asabeneh/30-Days-Of-JavaScript)
@@ -40,6 +40,29 @@ Dingen die ze overeen hebben:
 * Specificaties / Installatie
 * Licentie
 * (Screenshots als voorbeeld)
+
+### Git
+
+Git in het algemeen is een systeem/protocol. Waardoor je versie beheer voor je code kan toepassen. 
+1. Mocht je een fout maken, kan je heel gemakkelijk je vorige versie terug halen.
+2. Maakt het makkelijk om samen te werken.
+
+Je code staat ergens centraal. En door GIT te gebruiken kan je gemakkelijk code naar je lokale device te brengen en daar bepaalde veranderingen maken. In dit geval staat mijn code op github. Git werkt dus niet alleen met Github, het zou dus met allerlei verschillende soorten programma's zoals github kunnen werken.
+
+1. Git Pull
+Hier haal je de data van de algemene plek waar de data is opgeslagen (github).
+
+2. Git Add (Git remove mocht je een bestandje willen verwijderen)
+Zodra je jouw wijzingen hebt gemaakt. Add je deze in je lokale device als een soort pakket.
+
+3. Git Commit
+Als je tevreden bent met het pakket dat je hebt gemaakt dan commit je.
+
+4. Git Push
+Als laatste stuur je het nieuwe pakket dat je zelf hebt aangepast naar github. Waar andere personen dan weer verder kunnen werken met jouw code.
+
+<img width="450" alt="Plaatje over hoe GIT werkt" src="https://user-images.githubusercontent.com/118122875/218493189-835b0f4c-20f6-443d-8493-142232a8ac7b.png">
+
 
 ## **Week 3 | Project-tech**
 
