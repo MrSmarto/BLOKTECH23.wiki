@@ -11,8 +11,8 @@ Ik ben persoonlijk ook een grote anime fan. Toch spreek ik niet voor iedere anim
 
 * **online gevonden informatie**
 Een paar redenen waarom mensen mensen anime kijken: 
-* Emotional Impact
-* Has Taught Me Life Lessons
+1. Emotional Impact
+2. Has Taught Me Life Lessons
 
 * **wat vindt mijn doelgroep belangrijk? (in het echt vragen)**
 
