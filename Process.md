@@ -1,28 +1,3 @@
-##  **Week 1 | Backend-end Development**
-
-De opdrachten die we in de eerste les hebben gemaakt.<br>
-
-
-<img width="500" alt="Screenshot 2023-02-09 at 17 08 23" src="https://user-images.githubusercontent.com/118122875/217869286-85e3c5d7-fb82-47c1-894e-e9bb37b81ddd.png">
-
-<img width="500" alt="Screenshot 2023-02-09 at 17 08 44" src="https://user-images.githubusercontent.com/118122875/217869297-a60de0ba-1e9a-4eaa-a431-035003cc0cc3.png"><br>
-
-**Belangrijke inputs die ik heb gebruikt tijdens deze les:**
-
-* [mkdir = maak een mapje] 
-* [ls = laat een lijst zien]
-* [cd = ga naar een map]
-* [touch = maak een bestand aan]
-* [git branch = om in de main branch van je github te komen]
-* [git add . = maakt bestanden klaar]
-* [git status = te controleren zijn klaar gezet]
-* [git commit -m 'Dit het bericht' = een beschrijving geven aan de verandering]
-* [git push = het bestand versturen naar github]
-* [(github naam en wachtwoord opgeven)]
-* [Token wachtwoord aanmaken op github (BRON: Quinten Kok]
-
-## **Week 1 | Front-end Development**
-
 ## **Week 1 | Project-tech**
 
 Ik heb een mooie octocat gemaakt :)
@@ -42,4 +17,79 @@ Deze commands worden er gebruikt.<br>
 <img width="500" alt="Screenshot 2023-02-09 at 17 25 41" src="https://user-images.githubusercontent.com/118122875/217876036-5e34a3e2-2393-4df3-8ad8-ba72915199e1.png">
 
 Ik heb ook voor het eerst met markdown gewerkt. Dit begrijp ik eigenlijk nu al best goed.
+
+## **Week 2 | Project-tech**
+
+In week twee moesten wij opzoek gaan naar populaire repositories op Github. Om onderzoek te doen naar hoe zo'n populaire readme is opgebouwd.
+
+Ik kwam op de volgende ideeen:
+
+1. [chatGPT] (https://github.com/f/awesome-chatgpt-prompts)
+2. [30 days JS] (https://github.com/Asabeneh/30-Days-Of-JavaScript)
+3. [Chess] (https://github.com/timburgan/timburgan)
+4. [Help Ukraine] (https://github.com/sindresorhus/awesome)
+
+Dingen die ze overeen hebben:
+
+* Bugs
+* Snelle handleiding
+* Geen complete documentatie in de README. Maar wel in de WIKI.
+* Inhoudsopgave
+* Links naar meer info
+* Plaatjes
+* Specificaties / Installatie
+* Licentie
+* (Screenshots als voorbeeld)
+
+## **Week 3 | Project-tech**
+
+## **Week 4 | Project-tech**
+
+## **Week 5 | Project-tech**
+
+## **Week 6 | Project-tech**
+
+##  **Week 1 | Backend-end Development**
+
+De opdrachten die we in de eerste les hebben gemaakt.<br>
+
+<img width="500" alt="Screenshot 2023-02-09 at 17 08 23" src="https://user-images.githubusercontent.com/118122875/217869286-85e3c5d7-fb82-47c1-894e-e9bb37b81ddd.png">
+
+<img width="500" alt="Screenshot 2023-02-09 at 17 08 44" src="https://user-images.githubusercontent.com/118122875/217869297-a60de0ba-1e9a-4eaa-a431-035003cc0cc3.png"><br>
+
+**Belangrijke inputs die ik heb gebruikt tijdens deze les:**
+
+* [mkdir = maak een mapje] 
+* [ls = laat een lijst zien]
+* [cd = ga naar een map]
+* [touch = maak een bestand aan]
+* [git branch = om in de main branch van je github te komen]
+* [git add . = maakt bestanden klaar]
+* [git status = te controleren zijn klaar gezet]
+* [git commit -m 'Dit het bericht' = een beschrijving geven aan de verandering]
+* [git push = het bestand versturen naar github]
+* [(github naam en wachtwoord opgeven)]
+* [Token wachtwoord aanmaken op github (BRON: Quinten Kok]
+
+##  **Week 2 | Backend-end Development**
+
+##  **Week 3 | Backend-end Development**
+
+##  **Week 4 | Backend-end Development**
+
+##  **Week 5 | Backend-end Development**
+
+##  **Week 6 | Backend-end Development**
+
+## **Week 1 | Front-end Development**
+
+## **Week 2 | Front-end Development**
+
+## **Week 3 | Front-end Development**
+
+## **Week 4 | Front-end Development**
+
+## **Week 5 | Front-end Development**
+
+## **Week 6 | Front-end Development**
 
