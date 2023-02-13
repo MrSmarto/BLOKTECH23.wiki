@@ -18,17 +18,22 @@ Daarbij kan mijn requirementlijst bepaalde eisen bevatten zoals:
 ## Mijn requirement lijst
 
 **Gebruikerseisen**
+
 * De gebruiker moet binnen 30 seconden door het proces heen
 kunnen gaan
 * De gebruiker wilt kunnen zien wat er gebeurt met zijn ingeleverde
 flesje
-* De gebruiker wilt de BPB makkelijk kunnen herkennen
+* De gebruiker wilt de BPB makkelijk kunnen herkennen.
+
 **Technische eisen**
+
 * De bak waar de flesjes in terecht komen moet makkelijk
 vervangbaar zijn
 * De flesjes moeten gestolen kunnen worden
 * De counter moet gereset kunnen worden bij het legen van de bak
+
 **Bedrijfseisen**
+
 * Het product moet niet teveel kosten
 * De klant moet elk soort PET flesje t/t 500mL kunnen inleveren
 * Het product moet mensen triggeren om er gebruik van te maken
