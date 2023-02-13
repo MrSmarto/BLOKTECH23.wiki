@@ -24,14 +24,9 @@ Crunchyroll is een streaming service waarop allerlei soorten anime worden aangeb
 Netflix is een streaming service waarop allerlei soorten series worden aangeboden inc anime. Hieronder zie je wat foto's van hun applicatie.
 
 <img width="200" alt="foto 1 van Netflix" src="https://user-images.githubusercontent.com/118122875/218434723-f529c3b1-e19b-420d-a778-8a9dda343a8e.PNG">
-<img width="200" alt="foto 2 van Netflix" src="https://user-images.githubusercontent.com/118122875/218434627-02022d27-6ac3-4c88-92e2-e243718b104d.PNG)
-om/118122875/218434613-9018145c-177f-4072-92cb-d1a3385343ee.PNG">
+<img width="200" alt="foto 2 van Netflix" src="https://user-images.githubusercontent.com/118122875/218434627-02022d27-6ac3-4c88-92e2-e243718b104d.PNG">
 <img width="200" alt="foto 3 van Netflix" src="https://user-images.githubusercontent.com/118122875/218434639-60a1b4ef-9015-4ac5-8e58-a6c2f6007968.PNG">
-![IMG_8609](https://user-images.githubusercontent.com/118122875/218434723-f529c3b1-e19b-420d-a778-8a9dda343a8e.PNG)
 
-![IMG_8610](https://user-images.githubusercontent.com/118122875/218434627-02022d27-6ac3-4c88-92e2-e243718b104d.PNG)
-om/118122875/218434613-9018145c-177f-4072-92cb-d1a3385343ee.PNG)
-![IMG_8611](https://user-images.githubusercontent.com/118122875/218434639-60a1b4ef-9015-4ac5-8e58-a6c2f6007968.PNG)
 
 3. Gogoanime
 
