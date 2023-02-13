@@ -11,6 +11,8 @@ Het zou tof zijn als een gebruiker ook naar bepaalde anime series kan 'ZOEKEN'. 
 
 ## Vergelijkbare bedrijven
 
+Al deze voorbeelden zijn gemaakt uit een mobile first perspectief. Omdat ik vanuit een mobile first perspectief mijn eigen website ge maken.
+
 1. Crunchyroll
 
 Crunchyroll is een streaming service waarop allerlei soorten anime worden aangeboden. Hieronder zie je wat foto's van hun applicatie.
@@ -29,6 +31,10 @@ Netflix is een streaming service waarop allerlei soorten series worden aangebode
 
 
 3. Gogoanime
+
+Gogoanime is een gratis streaming website waarop je veel verschillende soorten anime series kan kijken. Hieronder zie je wat foto van hun website.
+
+<img width="200" alt="foto 1 van gogoanime" src="https://user-images.githubusercontent.com/118122875/218435587-c69a924d-cc4e-43cc-969c-55e48a41710a.png">
 
 
 
