@@ -15,9 +15,9 @@ Het zou tof zijn als een gebruiker ook naar bepaalde anime series kan 'ZOEKEN'. 
 
 Crunchyroll is een streaming service waarop allerlei soorten anime worden aangeboden. Hieronder zie je wat foto's van hun applicatie.
 
-![IMG_8606](https://user-images.githubusercontent.com/118122875/218433081-73e97bd8-2d5a-4b9f-b7d9-f1a16ceb13cc.PNG)
-![IMG_8607](https://user-images.githubusercontent.com/118122875/218433099-ed1526b9-5ca7-4fc0-b8f2-518b34d554a3.PNG)
-![IMG_8608](https://user-images.githubusercontent.com/118122875/218433105-4caa6713-2eff-428c-9473-21b1bd70ad24.PNG)
+![IMG_8606 width="250"](https://user-images.githubusercontent.com/118122875/218433081-73e97bd8-2d5a-4b9f-b7d9-f1a16ceb13cc.PNG)
+![IMG_8607 width="250"](https://user-images.githubusercontent.com/118122875/218433099-ed1526b9-5ca7-4fc0-b8f2-518b34d554a3.PNG)
+![IMG_8608 width="250"](https://user-images.githubusercontent.com/118122875/218433105-4caa6713-2eff-428c-9473-21b1bd70ad24.PNG)
 
 2. Netflix
 
