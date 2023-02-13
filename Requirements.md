@@ -19,21 +19,19 @@ Daarbij kan mijn requirementlijst bepaalde eisen bevatten zoals:
 
 **Gebruikerseisen**
 
-* De gebruiker moet binnen 30 seconden door het proces heen
+* De gebruiker wilt naar een anime kunnen zoeken, zodat een anime uitkiezen makkelijker wordt. 
 kunnen gaan
-* De gebruiker wilt kunnen zien wat er gebeurt met zijn ingeleverde
-flesje
-* De gebruiker wilt de BPB makkelijk kunnen herkennen.
+* De gebruiker wilt een anime serie kunnen opslaan/liken.
+* De gebruiker wilt gemakkelijk de verschillende soorten genre's kunnen inzien die op de website worden aangeboden.
+* De gebruiker wilt zodra die op een anime serie klikt, er een informatie pagina is.
 
 **Technische eisen**
 
-* De bak waar de flesjes in terecht komen moet makkelijk
-vervangbaar zijn
-* De flesjes moeten gestolen kunnen worden
-* De counter moet gereset kunnen worden bij het legen van de bak
+* De gebruiker wilt een persoonlijk profiel kunnen aanmaken.
+* De gebruiker wilt dat al zijn gelikede anime's worden opgeslagen op zijn persoonlijke profiel.
+
 
 **Bedrijfseisen**
 
-* Het product moet niet teveel kosten
-* De klant moet elk soort PET flesje t/t 500mL kunnen inleveren
-* Het product moet mensen triggeren om er gebruik van te maken
+* Het product moet gratis zijn voor alle gebruikers.
+* De gebruiker moet contact kunnen opnemen met ons.
