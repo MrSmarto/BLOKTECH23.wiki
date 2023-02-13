@@ -25,6 +25,10 @@ De opdrachten die we in de eerste les hebben gemaakt.<br>
 
 ## **Week 1 | Project-tech**
 
+Ik heb een mooie octocat gemaakt :)
+
+<img width="250" alt="Screenshot 2023-02-09 at 17 25 41" src="https://user-images.githubusercontent.com/118122875/218478168-0ae33617-9440-4938-9f64-2adb24b8279b.png">
+
 In deze eerste les zijn we geintroduceerd aan het CLI(Terminal). Via de CLI hebben we homebrew gedownload en vervolgens daarme "Git" gedownload. Git gaan we gebruiken om met meerdere personen aan een project te kunnen werken ook wel een "version control" programma. Tijdens het gebruik van Git gebruiken we voornamelijk 4 codes: 
 <ul>
 <li> 1. git pull </li>
