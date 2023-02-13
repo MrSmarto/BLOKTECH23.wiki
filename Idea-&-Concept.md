@@ -1,6 +1,7 @@
 ## Concept 
 
 Naam: Anime Smart - HBO STUDIO'S
+
 Logo: <img width="200" alt="logo van mijn project" src="https://user-images.githubusercontent.com/118122875/218447458-6fec001d-c797-43b2-9c00-17fcfd5513a2.png">
 
 
