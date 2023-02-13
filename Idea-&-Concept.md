@@ -1,6 +1,6 @@
 ## Concept 
 
-Naam: Anime Smart - HBO STUDIO'S
+Naam: Anime Smart - Thijmen Smart Studio'S
 
 <img width="200" alt="logo van mijn project" src="https://user-images.githubusercontent.com/118122875/218448690-2c578300-93d5-4236-865e-14b83a1c9312.png">
 
