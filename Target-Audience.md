@@ -1,1 +1,1 @@
-hallo
+In dit hoofdstuk denk ik na over de doelgroep. Denk na over je doelgroep. Het helpt altijd om één kerndoelgroep te hebben waarvoor je gaat ontwerpen. Bijvoorbeeld; sportfanaten om mensen te matchen op basis van sport, netflixers om mensen te matchen op basis van welke serie ze willen kijken enz. Doe wat onderzoek naar je publiek en voeg het toe aan je wiki: wat weet je over deze mensen, wat zijn hun wensen en uitdagingen ? Kun je online meer informatie over hen vinden? Kun je met enkele leden van je doelgroep praten om te vragen wat zij belangrijk vinden?
