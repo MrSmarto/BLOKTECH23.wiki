@@ -61,7 +61,7 @@ Als je tevreden bent met het pakket dat je hebt gemaakt dan commit je.
 4. Git Push
 Als laatste stuur je het nieuwe pakket dat je zelf hebt aangepast naar github. Waar andere personen dan weer verder kunnen werken met jouw code.
 
-Je kan dus ook via visual studio code met GIT werken. 
+Je kan dus ook via visual studio code met GIT werken. Het is handig om eerst met de CLI te werken, zodat je de commando's leert. Vervolgens is het handig om bijvoorbeeld met VSC te werken.
 
 <img width="450" alt="Plaatje over hoe GIT werkt" src="https://user-images.githubusercontent.com/118122875/218493189-835b0f4c-20f6-443d-8493-142232a8ac7b.png">
 
