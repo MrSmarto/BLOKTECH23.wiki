@@ -96,6 +96,53 @@ De opdrachten die we in de eerste les hebben gemaakt.<br>
 * [(github naam en wachtwoord opgeven)]
 * [Token wachtwoord aanmaken op github (BRON: Quinten Kok]
 
+### Vragen voor deze week
+
+#### How does require work under the hood?
+
+
+#### What's the difference between dependencies and devDependencies?
+
+Over het algemeen worden dependencies gebruikt voor pakketten die nodig zijn om het project te laten functioneren, terwijl devDependencies worden gebruikt voor pakketten die alleen nodig zijn tijdens de ontwikkeling. Door deze twee soorten afhankelijkheden te scheiden, kan je het project geordend houden en voorkom je dat onnodige pakketten in de productieomgeving worden geïnstalleerd.
+
+#### What are the differences between global and local dependencies?
+
+1. Instillatie locatie
+Global dependecies worden op je computer geïnstalleerd terwijl local dependencies lokaal in je rojectdirectory worden geïnstalleerd.
+
+2. Beschikbaarheid
+Global dependecies zijn geberuikbaar voor alle projecten op je computer, terwijl local dependencies specifiek zijn voor het project waarin ze zijn geïnstalleerd en alleen door dat project kunnen worden gebruikt.
+
+3. De versie/updates
+Global dependecies orden meestal gebruikt voor tools die je in meerdere projecten gebruikt en hebben daarom ook een stabiele versie die zelden wordt veranderd. Terwijl local dependencies specifiek zijn voor het project en vaak een versiebereik hebben dat vaker wordt bijgewerkt.
+
+4. Gebruik 
+Global dependecies zijn meestal op zichzelf staande tools, zoals code-editors of hulpprogramma's. Terwijl local dependencies meestal pakketten zijn waarvan je project afhanekelijk is om te worden uitgevoerd.
+
+#### What tasks can you run with npm run scripts?
+
+Dit zijn een paar voorbeelden:
+
+1. De applicatie opstarten
+Voorbeeld: "start": "node app.js"
+
+2. De applicatie bouwen voor productie
+Voorbeeld: "build": "webpack --mode production"
+
+3. Bepaalde test runnen
+Voorbeeld: "test": "mocha tests/**/*.js"
+
+4. Een ontwikkelserver starten met automatisch herladen:
+Voorbeeld: "nodemon app.js"
+
+5. je code 'linten'
+Voorbeeld: "lint": "eslint src/**/*.js"
+
+
+
+
+
+
 ##  **Week 2 | Backend-end Development**
 
 ##  **Week 3 | Backend-end Development**
