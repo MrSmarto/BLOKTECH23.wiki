@@ -139,11 +139,20 @@ Voorbeeld: "nodemon app.js"
 Voorbeeld: "lint": "eslint src/**/*.js"
 
 
-
-
-
-
 ##  **Week 2 | Backend-end Development**
+Client (request)
+* 
+*
+* 
+
+Server (response)
+* 
+*
+*
+
+Metadata wordt opgeslagen in de header. Daaruit kunnen we uitlezen of een request is gelukt. Headers kan je ook goed customizen, zelfs besplissen wat voor content type je mee stuurt etc.
+
+[Express] (https://expressjs.com/) 
 
 ##  **Week 3 | Backend-end Development**
 
