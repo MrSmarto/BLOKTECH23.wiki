@@ -149,6 +149,9 @@ Server (response)
 * Een maschine die wacht op een aanvraag
 * Stuurt de response terug naar de gebruiker
 
+Request = de url die je in je browser invoert
+response = de html maar ook css, plaatjes etc
+
 Metadata wordt opgeslagen in de header. Daaruit kunnen we uitlezen of een request is gelukt. Headers kan je ook goed customizen, zelfs besplissen wat voor content type je mee stuurt etc.
 
 [Express] (https://expressjs.com/) 
