@@ -141,14 +141,13 @@ Voorbeeld: "lint": "eslint src/**/*.js"
 
 ##  **Week 2 | Backend-end Development**
 Client (request)
-* 
-*
-* 
+* De actie van de user
+* Is vaak op de web browser
+* wilt een response back
 
 Server (response)
-* 
-*
-*
+* Een maschine die wacht op een aanvraag
+* Stuurt de response terug naar de gebruiker
 
 Metadata wordt opgeslagen in de header. Daaruit kunnen we uitlezen of een request is gelukt. Headers kan je ook goed customizen, zelfs besplissen wat voor content type je mee stuurt etc.
 
