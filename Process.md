@@ -168,6 +168,19 @@ Metadata wordt opgeslagen in de header. Daaruit kunnen we uitlezen of een reques
 
 ## **Week 2 | Front-end Development**
 
+Hoe zouden we progressive enhancement kunnen toepassen op ons eigen project? Ik heb de
+
+* What type of component is it (design pattern)
+
+* How is it enhanced with CSS
+
+* What client-side JavaScript is used?
+
+* Does it use a web api?
+
+* Does it work with JavaScript disabled?
+
+
 ## **Week 3 | Front-end Development**
 
 ## **Week 4 | Front-end Development**
