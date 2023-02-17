@@ -156,6 +156,7 @@ Metadata wordt opgeslagen in de header. Daaruit kunnen we uitlezen of een reques
 
 [Express] (https://expressjs.com/) 
 
+
 ##  **Week 3 | Backend-end Development**
 
 ##  **Week 4 | Backend-end Development**
@@ -166,9 +167,11 @@ Metadata wordt opgeslagen in de header. Daaruit kunnen we uitlezen of een reques
 
 ## **Week 1 | Front-end Development**
 
+Eigenlijk heb ik in deze week ES6 geintroduceert gekregen. Ik vindt het super interessant maar wel echt lastig. Ik ben benieuwd hoe aankomende weken gaan verlopen.
+
 ## **Week 2 | Front-end Development**
 
-Hoe zouden we progressive enhancement kunnen toepassen op ons eigen project? Ik heb de
+Hoe zouden we progressive enhancement kunnen toepassen op ons eigen project? Daarnaast hebben we ook veel voorbeelden en live demo's gekregen van Robert. Als laatste hebben we kunnen zien hoe API's toegepast kunnen worden op een website.
 
 * What type of component is it (design pattern)
 
