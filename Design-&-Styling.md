@@ -12,10 +12,6 @@ Hier krijg je een impressieve van mijn concept: ANIME SMARTY
 
 ### Empty state
 
+<img width="250" alt="Screenshot 2023-02-09 at 17 25 41" src="https://user-images.githubusercontent.com/118122875/219976738-3f3c81a8-6d71-4167-b960-badf07e66039.jpg">
+<img width="250" alt="Screenshot 2023-02-09 at 17 25 41" src="https://user-images.githubusercontent.com/118122875/219976805-ea067475-505a-4a5e-a62c-f89bb1d48838.jpg">
 
-Think about the look and feel of your application. Create a moodboard, a brand tile, pick colors, pick typography etc. Look for inspiration online on pinterest or design websites.
-
-Methods that can be used for research:
-
-https://cmdmethods.nl/cards/stepping-stones/mood-board
-http://styletil.es/
