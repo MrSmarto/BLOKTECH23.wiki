@@ -156,6 +156,16 @@ Metadata wordt opgeslagen in de header. Daaruit kunnen we uitlezen of een reques
 
 [Express] (https://expressjs.com/) 
 
+### How does the app instance work? What makes it possible you can do things like app.get or app.listen?
+
+* app.get() is used to define a route for the HTTP GET method. When a client makes a GET request to a specific URL, the function you pass to app.get() will be executed.
+
+* app.listen() is used to start the Express application listening for incoming requests on a specific port. When you call app.listen(), the application starts listening for incoming requests, and any routes you have defined using app.get() will be executed when the corresponding URLs are requested.
+
+In summary, the app instance is a representation of an Express application, which provides a set of properties and methods that you can use to define the behavior of your web application. app.get() and app.listen() are examples of such properties and methods that are available on the app instance, and they allow you to define routes and start the application listening for incoming requests, respectively.
+
+### What are the req and res parameters?
+
 
 ##  **Week 3 | Backend-end Development**
 
