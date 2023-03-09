@@ -5,7 +5,7 @@
 * [Requirements](https://github.com/MrSmarto/BLOKTECH23/wiki/Requirements)
 * [Design & Styling](https://github.com/MrSmarto/BLOKTECH23/wiki/Design-&-Styling)
 * [Interface](https://github.com/MrSmarto/BLOKTECH23/wiki/Interface)
-* [Feature process explained](https://github.com/MrSmarto/BLOKTECH23/wiki/Interface)
+* [Feature Process Explained](https://github.com/MrSmarto/BLOKTECH23/wiki/Feature-process-explained)
 
 
 ## Configuration | 
