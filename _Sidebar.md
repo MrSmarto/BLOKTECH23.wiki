@@ -13,6 +13,7 @@
 * [Local Dev Environment](https://github.com/MrSmarto/BLOKTECH23/wiki/Local-Dev-Environment)
 * [Linters and Standards](https://github.com/MrSmarto/BLOKTECH23/wiki/Linters-and-Standards)
 * [Deployment](https://github.com/MrSmarto/BLOKTECH23/wiki/Deployment)
+* [Dev Dependencies & Dependencies](https://github.com/MrSmarto/BLOKTECH23/wiki/Deployment)
 
 ## Server-side | 
 * [Templating engine](https://github.com/MrSmarto/BLOKTECH23/wiki/Templating-engine)
