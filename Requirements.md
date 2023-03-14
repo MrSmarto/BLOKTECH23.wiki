@@ -1,4 +1,4 @@
-Om ervoor te zorgen dat mijn ontwerp aan alle eisen voldoet, kan ik een complete lijst opstellen met eisen die dienen als planningstool en checklist.
+Om ervoor te zorgen dat mijn applicatie aan alle eisen voldoet aan de hand van mijn [job story](https://github.com/MrSmarto/BLOKTECH23/wiki/Job-Stories), moet ik een complete lijst opstellen met eisen die dienen als planningstool en checklist.
 
 Dat doe ik door **stakeholders** te onderzoeken, in mijn geval zijn dat:
 
@@ -17,21 +17,48 @@ Daarbij kan mijn requirementlijst bepaalde eisen bevatten zoals:
 
 ## Mijn requirement lijst
 
-**Gebruikerseisen**
+Allereerst ben ik zelf gaan nadenken over wat de gebruikers eisen, technische eisen en bedrijfs eisen zouden kunnen zijn. Deze eisen lees je hieronder terug.
 
-* De gebruiker wilt naar een anime kunnen zoeken, zodat een anime uitkiezen makkelijker wordt. 
-kunnen gaan
+### Gebruikerseisen
+
+* De gebruiker makkelijk zijn opgeslagen anime's kunnen inzien.
 * De gebruiker wilt een anime serie kunnen opslaan/liken.
-* De gebruiker wilt gemakkelijk de verschillende soorten genre's kunnen inzien die op de website worden aangeboden.
-* De gebruiker wilt zodra die op een anime serie klikt, er een informatie pagina is.
+* De gebruiker wilt een anime kunnen verwijderen.
+* De gebruiker wilt grappige anime quotes kunnen lezen.
+* De gebruiker wilt gemakkelijk verschillende anime's kunnen bekijken.
+* De gebruiker wilt gedetailleerde informatie over de uitgekozen anime kunnen lezen.
 
-**Technische eisen**
+### Technische eisen**
 
 * De gebruiker wilt een persoonlijk profiel kunnen aanmaken.
-* De gebruiker wilt dat al zijn gelikede anime's worden opgeslagen op zijn persoonlijke profiel.
+* De gebruiker wilt op een aantrekkelijke site anime's kunnen opzoeken
 
-
-**Bedrijfseisen**
+### Bedrijfseisen**
 
 * Het product moet gratis zijn voor alle gebruikers.
 * De gebruiker moet contact kunnen opnemen met ons.
+
+### MoSCoW methode
+
+Ik wil graag de bovenstaande eisen valideren door de MoSCoW methode te gebruiken. Lees meer over de [MoSCoW Methode door op deze link te klikken](https://storiesonboard.com/blog/moscow-prioritization-model).
+
+#### Must have:
+* De gebruiker makkelijk zijn opgeslagen anime's kunnen inzien.
+* De gebruiker wilt een anime serie kunnen opslaan/liken.
+* De gebruiker wilt gemakkelijk verschillende anime's kunnen bekijken.
+* De gebruiker wilt gedetailleerde informatie over de uitgekozen anime kunnen lezen.
+* De opslaan/like functionaliteit moet werkend zijn.
+* De verwijder functionaliteit moet werkend zijn.
+
+#### Should have:
+* De gebruiker wilt grappige anime quotes kunnen lezen.
+* De gebruiker wilt een anime kunnen verwijderen.
+
+
+### Could have:
+* De app moet een inlog scherm hebben
+* De gebruiker moet een episode's van anime's moeten kunnen kijken
+* Er kan gezocht worden naar anime's via een zoekbalk
+
+
+
