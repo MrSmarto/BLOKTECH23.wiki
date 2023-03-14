@@ -1,8 +1,12 @@
-# Vergelijkbare bedrijven (concurrenten)
+## Vergelijkbare bedrijven (concurrenten)
 
-Tijdens het bedenken van een concept is het altijd handig om onderzoek te doen naar soortgelijke apps. Zo kan je zien wat er al op de markt is en inspiratie op doen. Ook kan je kijken naar bepaalde design patterns die vaak gebruikt worden bij deze soortgelijke apps en deze toepassen op je eigen app. Al met al is het onderzoeken van competitie erg nuttig voor je eigen app en kan het er alleen maar beter van worden.
+Ik vindt het belangrijk om onderzoek te doen naar soortgelijks apps binnen de streaming branche. Hierdoor kan ik inspiratie doen en een beter idee krijgen van wat ik wil uitwerken voor mijn eigen applicatie. Hierdoor kan je applicatie eigenlijk alleen maar door groeien. Er zijn een paar punten waar ik specifiek op ging letten en deze zijn: `Wat voor informatie per serie/film wordt er gegeven`, `hoe ziet de detailpagina eruit`, `op welke manier kan een gebruiker zijn persoonlijk opgeslagen lijst terug vinden` en `hoe ziet de vormgeving eruit`. Hierbij denk ik bijvoorbeeld aan:
 
-Aangezien ik bezig ben met een like-feature voor een matching app, ga ik ook onderzoek doen naar andere matching apps. Hierbij let ik op design patterns zoals liking, disliking, chatten, deleten en navigeren.
+* Navigatie
+* Verwijderen
+* Opslaan
+* Disliken
+* Beoordelen
 
 ### Crunchyroll
 
