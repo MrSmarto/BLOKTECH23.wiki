@@ -28,3 +28,5 @@ Een paar redenen waarom mensen mensen anime kijken:
 Alexia:
 
 Doe wat onderzoek naar je publiek en voeg het toe aan je wiki: wat weet je over deze mensen, wat zijn hun wensen en uitdagingen ? Kun je online meer informatie over hen vinden? Kun je met enkele leden van je doelgroep praten om te vragen wat zij belangrijk vinden?
+
+![gon-rage-cry](https://user-images.githubusercontent.com/118122875/225004537-a9c15b94-ccc1-46a8-bb91-31b5e40a906c.gif)
