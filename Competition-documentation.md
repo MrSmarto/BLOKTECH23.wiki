@@ -65,3 +65,5 @@ Gogoanime is een online streaming website waar gebruikers gratis anime kunnen be
 <img width="200" alt="foto 1 van gogoanime" src="https://user-images.githubusercontent.com/118122875/218435587-c69a924d-cc4e-43cc-969c-55e48a41710a.png">
 <img width="400" alt="foto 2 van gogoanime" src="https://user-images.githubusercontent.com/118122875/218440237-561c3448-5402-4c52-949e-98c3e44229f5.png">
 
+![giphy](https://user-images.githubusercontent.com/118122875/225004359-e2b1bad0-8f73-4db1-b252-e5d82806580e.gif)
+
