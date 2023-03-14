@@ -22,11 +22,16 @@ Een paar redenen waarom mensen mensen anime kijken:
 4. Creative Visuals
 5. Interesting World Building
 
+[bron](https://www.quizlet.nl/lijstje/1981/10-redenen-waarom-je-anime-zou-moeten-kijken/)
 
 * **wat vindt mijn doelgroep belangrijk? (in het echt vragen)**
 
 Alexia:
 
 Doe wat onderzoek naar je publiek en voeg het toe aan je wiki: wat weet je over deze mensen, wat zijn hun wensen en uitdagingen ? Kun je online meer informatie over hen vinden? Kun je met enkele leden van je doelgroep praten om te vragen wat zij belangrijk vinden?
+
+Tristan:
+
+Tobias:
 
 ![gon-rage-cry](https://user-images.githubusercontent.com/118122875/225004537-a9c15b94-ccc1-46a8-bb91-31b5e40a906c.gif)
