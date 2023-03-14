@@ -42,6 +42,9 @@ Allereerst ben ik zelf gaan nadenken over wat de gebruikers eisen, technische ei
 
 Ik wil graag de bovenstaande eisen valideren door de MoSCoW methode te gebruiken. Lees meer over de [MoSCoW Methode door op deze link te klikken](https://storiesonboard.com/blog/moscow-prioritization-model).
 
+![download](https://user-images.githubusercontent.com/118122875/225040311-2103dd10-c848-4997-bc92-6a6783b46ab4.jpg)
+
+
 #### Must have:
 * De gebruiker makkelijk zijn opgeslagen anime's kunnen inzien.
 * De gebruiker wilt een anime serie kunnen opslaan/liken.
