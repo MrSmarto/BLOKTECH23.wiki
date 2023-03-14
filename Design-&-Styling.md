@@ -1,6 +1,9 @@
 ## Moodboard | Brand title, colors and typography
 
-Hier krijg je een impressieve van mijn concept: ANIME SMARTY
+Nadat ik [idee](https://github.com/MrSmarto/BLOKTECH23/wiki/Idea-&-Concept) heb bedacht voor deze applicatie heb ik onderzoek gedaan naar de [concurrenten](https://github.com/MrSmarto/BLOKTECH23/wiki/Competition-documentation) in deze branche waardoor ik op een paar ideeen ben gekomen voor mijn applicatie.
+
+Hieronder vindt je een `STIJLBLAD` voor mijn concept. Hierin vindt je belangrijke vormgeving elementen die ik wil gebruiken.
+
 ![stijlblad anime smarty](https://user-images.githubusercontent.com/118122875/219974901-b9e10d83-b48f-4372-8eed-7b6515438e5e.jpg)
 
 ## States
