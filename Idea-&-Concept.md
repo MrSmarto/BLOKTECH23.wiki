@@ -12,7 +12,7 @@ Een gebruiker kan via de homepagina door bepaalde lijstjes van anime's swipen wa
 3. Anime quote generator
 3. Drie pagina's: Homepagina, Detailpagina en een accountpagina.
 
-Ik heb onderzoek gedaan naar soort gelijke bedrijven bekijk hier mijn [verslag](https://github.com/MrSmarto/BLOKTECH23/wiki/Competition-documentation)
+### Ik heb onderzoek gedaan naar soort gelijke bedrijven bekijk hier mijn [verslag](https://github.com/MrSmarto/BLOKTECH23/wiki/Competition-documentation)
 
 ![48f70c3f92a28fc6d432620eb88442d4](https://user-images.githubusercontent.com/118122875/224996865-be4507b2-f906-4027-9b89-1a337831625c.gif)
 
