@@ -4,7 +4,9 @@ Ik vindt het belangrijk om onderzoek te doen naar soortgelijks apps binnen de st
 1. `Wat voor informatie per serie/film wordt er gegeven`
 2. `hoe ziet de detailpagina eruit`
 3. `op welke manier kan een gebruiker zijn persoonlijk opgeslagen lijst terug vinden`
-4. `hoe ziet de vormgeving eruit`. Hierbij denk ik bijvoorbeeld aan:
+4. `hoe ziet de vormgeving eruit`. 
+
+Hierbij denk ik bijvoorbeeld aan:
 
 * Navigatie
 * Verwijderen
