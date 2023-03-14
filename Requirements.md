@@ -61,4 +61,5 @@ Ik wil graag de bovenstaande eisen valideren door de MoSCoW methode te gebruiken
 * Er kan gezocht worden naar anime's via een zoekbalk
 
 
+![luffy-gear](https://user-images.githubusercontent.com/118122875/225034186-35b6a7a1-73e6-417b-8dcc-13d00305c006.gif)
 
