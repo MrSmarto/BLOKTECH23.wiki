@@ -1,6 +1,6 @@
 Versiebeheer is het proces van het beheren van wijzigingen aan een bestand zoals code in de loop van de tijd. Het stelt mij in staat om eerdere versies van mijn bestanden te bekijken en wijzigingen terug te draaien als dat nodig is door bijvoorbeeld een fout. Het is vooral belangrijk voor software-ontwikkeling, omdat het ontwikkelaars in staat stelt om samen te werken aan een code, zonder dat ze elkaars werk overschrijven. Het maakt het ook gemakkelijker om bugs te vinden en op te lossen en verbeteringen aan te brengen in de code.
 
-## GIT
+## GIT | Hiermee werk ik
 
 `Git is een populaire gedistribueerd versiebeheersysteem`
 > Dit betekent dat ontwikkelaar via GIT lokaal aanpassingen kunnen maken` 
