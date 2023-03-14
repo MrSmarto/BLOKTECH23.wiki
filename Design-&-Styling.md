@@ -8,6 +8,8 @@ Hieronder vindt je een `STIJLBLAD` voor mijn concept. Hierin vindt je belangrijk
 
 ## States
 
+Mocht ik genoeg tijd over hebben dan zou ik deze onderstaande states willen verwerken in mijn applicatie. Dit zijn de `WIREFRAMES` die ik voor deze specifieke pagina's heb gemaakt.
+
 ### Error state
 
 <img width="250" alt="Screenshot 2023-02-09 at 17 25 41" src="https://user-images.githubusercontent.com/118122875/219976738-3f3c81a8-6d71-4167-b960-badf07e66039.jpg">
