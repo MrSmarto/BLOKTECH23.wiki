@@ -41,6 +41,7 @@ Hieronder laat ik je wat willekeurige foto's zien van hoe het eindresultaat is g
 3. Accountpagina
 <img width="150" alt="Screenshot 2023-03-14 at 15 55 03" src="https://user-images.githubusercontent.com/118122875/225041485-0ac76afd-33ea-43e2-9268-d6f59ae4d295.png">
 
+![giphy](https://user-images.githubusercontent.com/118122875/225044879-540f1e87-a724-42fb-a954-847e436aa490.gif)
 
 
 
