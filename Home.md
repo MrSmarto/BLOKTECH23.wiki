@@ -8,4 +8,7 @@ Kom hier meer te weten over mijn individuele opdracht voor mijn project tech app
 Het concept, configurations, server-side code en client-side code
 ```
 
+![mikasa-attack-on-titan](https://user-images.githubusercontent.com/118122875/225022579-7599ad2d-efce-4b53-aea8-3fe364e5df64.gif)
+
+
 
