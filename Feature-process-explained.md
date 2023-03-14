@@ -52,7 +52,7 @@ Nu we opgeslagen films op de homepagina kunnen tonen, willen we de mogelijkheid 
 
 * `5.3` Voeg de nodige routes toe aan de backend, om de lijst met opgeslagen films bij te verwijderen uit de collectie.
 
-## `Stap 6:` Het bijwerken van de opslaanknop
+## `Stap 6: Het bijwerken van de opslaanknop`
 We hebben nu de functionaliteit om films op te slaan en te verwijderen uit de lijst met opgeslagen films. Maar de opslaanknop op de detailpagina van de film moet ook worden bijgewerkt, zodat deze de juiste status weergeeft (opgeslagen of niet opgeslagen).
 
 * `6.1` Schrijf de functie om te controleren of een film al is opgeslagen of niet.
@@ -61,25 +61,25 @@ We hebben nu de functionaliteit om films op te slaan en te verwijderen uit de li
 
 * `6.3` Schrijf de functie om de status van de opslaanknop bij te werken, wanneer een film wordt toegevoegd of verwijderd uit de lijst met opgeslagen films.
 
-## `Stap 7:` Het opslaan van de lijst met opgeslagen films in de MONGODB server
+## `Stap 7: Het opslaan van de lijst met opgeslagen films in de MONGODB server`
 Tot nu toe hebben we de lijst met opgeslagen films alleen opgeslagen in de server. Maar we willen deze lijst ook opslaan in de database, zodat deze behouden blijft, zelfs als de server opnieuw wordt gestart.
 
-* 7.1 Schrijf de functie om de lijst met opgeslagen films op te slaan in de database.
+* `7.1` Schrijf de functie om de lijst met opgeslagen films op te slaan in de database.
 
-* 7.2 Voeg de nodige routes toe aan de backend, om de lijst met opgeslagen films op te slaan en op te halen vanuit de database.
+* `7.2` Voeg de nodige routes toe aan de backend, om de lijst met opgeslagen films op te slaan en op te halen vanuit de database.
 
-* 7.3 Voeg de nodige code toe aan de frontend, om de lijst met opgeslagen films op te halen vanuit de database, wanneer de pagina wordt geladen.
+* `7.3` Voeg de nodige code toe aan de frontend, om de lijst met opgeslagen films op te halen vanuit de database, wanneer de pagina wordt geladen.
 
-## Stap 8: Het gebruik van een .env-bestand
+## `Stap 8: Het gebruik van een .env-bestand`
 Om de beveiliging van onze applicatie te verbeteren, willen we ons MongoDB-wachtwoord opslaan in een .env-bestand, in plaats van rechtstreeks in de code. Dit zorgt ervoor dat het wachtwoord niet zichtbaar is voor anderen die de code bekijken.
 
-* 8.1 Maak een .env-bestand aan en voeg het MongoDB-wachtwoord toe als een omgevingsvariabele.
+* `8.1` Maak een .env-bestand aan en voeg het MongoDB-wachtwoord toe als een omgevingsvariabele.
 
-* 8.2 Gebruik de omgevingsvariabele in de code, in plaats van het wachtwoord rechtstreeks in te voeren.
+* `8.2` Gebruik de omgevingsvariabele in de code, in plaats van het wachtwoord rechtstreeks in te voeren.
 
-## Stap 9: Het testen van de applicatie
+## `Stap 9: Het testen van de applicatie`
 
 Nu we de basisfunctionaliteit van onze applicatie hebben geïmplementeerd, is het tijd om de applicatie te testen en ervoor te zorgen dat alles werkt zoals verwacht.
 
-9.1 Test de functionaliteit om films op te slaan en te verwijderen
+`9.1` Test de functionaliteit om films op te slaan en te verwijderen
 
