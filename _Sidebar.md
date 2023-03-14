@@ -1,5 +1,6 @@
 ## Concept | 
 * [Idea & Concept](https://github.com/MrSmarto/BLOKTECH23/wiki/Idea-&-Concept)
+* [Competition Documentation](https://github.com/MrSmarto/BLOKTECH23/wiki/Competition-documentation)
 * [Target Audience](https://github.com/MrSmarto/BLOKTECH23/wiki/Target-Audience)
 * [Job Stories](https://github.com/MrSmarto/BLOKTECH23/wiki/Job-Stories)
 * [Requirements](https://github.com/MrSmarto/BLOKTECH23/wiki/Requirements)
