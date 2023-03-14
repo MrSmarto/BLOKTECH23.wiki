@@ -83,3 +83,5 @@ Nu we de basisfunctionaliteit van onze applicatie hebben geïmplementeerd, is he
 
 `9.1` Test de functionaliteit om films op te slaan en te verwijderen
 
+![ichigo-bankai-gif-9](https://user-images.githubusercontent.com/118122875/225044698-dfbd74b5-e520-4123-9383-0f879f6e8ca5.gif)
+
