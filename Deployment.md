@@ -25,7 +25,7 @@ Deze bedrijven staan boven aan als het neerkomt op hosting services. Ik ga [Hero
 | [PaaS](https://www.ibm.com/topics/paas#:~:text=PaaS%2C%20or%20Platform%2Das%2Da%2DService%2C%20is,maintaining%20that%20platform%20on%2Dpremises.) | [IaaS](https://www.ibm.com/topics/iaas#:~:text=the%20next%20step-,What%20is%20IaaS%20(Infrastructure%2Das%2Da%2DService)%3F,as%2Dyou%2Dgo%20basis.) |
 | Makkelijker te begrijpen | Moeilijker te begrijpen|
 
-Na wat te hebben gelezen over beide bedrijven zou ik graag willen werken met [Heroku]()
+Na wat te hebben gelezen over beide bedrijven zou ik graag willen werken met [Heroku](https://www.heroku.com/) omdat deze toegankelijker lijkt voor een beginnende developer zoals ik.
 
 
 ![UnripeGlamorousCaiman-size_restricted](https://user-images.githubusercontent.com/118122875/225273541-2a90b80f-e18d-4b31-900f-a8e9aa268a72.gif)
