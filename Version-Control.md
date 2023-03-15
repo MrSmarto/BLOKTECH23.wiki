@@ -42,12 +42,22 @@ Zorgt ervoor dat je eerst jouw terminal opent op het device waarmee jij werkt. Z
 
 * Zorg dat je de juiste folder in de terminal zit. 
 > Gebruik bijvoorbeeld de commands `ls` & `cd` om te navigeren.
-* Eenmaal in de juiste map typ je: `git add .`
-> Zorgt TEST 
-* Typ dan: `git commit -m “bericht”`
-> Zorgt TEST 
-* Typ dan: `git push`
 
+* Eenmaal in de juiste map typ je: `git add .`
+> Hierdoor worden alle bestanden en wijzigingen in de huidige directory en subdirectories toegevoegd aan het `staging area`, waardoor je deze kunt commiten en opnemen in je Git-repository. Het .-teken in git add . betekent "voeg alles toe".
+
+* Typ: `git status`
+> hierdoor krijg je een overzicht van wijzigingen in je werkdirectory. Git vertelt je letterlijk welke bestanden zijn aangepast en of deze wijzigingen zijn toegevoegd aan de staging area of niet. Het verteld je ook wat je moet doen om je wijzigingen op te slaan in Git.
+
+* Typ dan: `git commit -m “bericht”`
+> git commit -m is een commando waarmee ik een nieuwe commit kan aanmaken met een korte beschrijving van de wijzigingen die zijn aangebracht in de bestanden die zich bevinden in de staging area. Een voorbeeld:
+
+```
+git commit -m “ik heb net aanpassingen gemaakt aan mijn version control respository”
+```
+
+* Typ dan: `git push`
+> is een Git-commando dat ik gebruik om lokale commits en wijzigingen in een mijn lokale Git-repository naar github te sturen.
 
 ## Git
 
