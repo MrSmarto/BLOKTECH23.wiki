@@ -18,7 +18,7 @@
 
 ## Server-side | 
 * [Templating engine](https://github.com/MrSmarto/BLOKTECH23/wiki/Templating-engine)
-* [Application structure](https://github.com/MrSmarto/BLOKTECH23/wiki/Application-structure)
+* [Application & Database structure's](https://github.com/MrSmarto/BLOKTECH23/wiki/Application-structure)
 
 ## Client-side | 
 * [Progressive Enhancement](https://github.com/MrSmarto/BLOKTECH23/wiki/Progressive-Enhancement)
