@@ -38,14 +38,24 @@ fetch('https://animechan.vercel.app/api/random')
 
 ```
 
+Ik zal je stapsgewijs uitleggen wat er in mijn code hierboven gebeurd:
 
-Write about what client or third party you researched and why you used specific API's for your feature.
+1. De eerste drie regels zijn variabelen die elementen selecteren in de HTML-pagina en deze verbindt je met de html elementen. Door middel van de querySelector kunnen we elementen selecteren door hun CSS-selector te selecteren.
+> section:nth-of-type(3) h1
 
-* What web API's did you find that could be implemented in your project?
-* What third party API's did you find that could be implemented in your project? 
-* Why did you choose your specific API? Based on documentation? Based on ease of use?
-* Did the API hav exactly the data you were looking for or did you need to combine multiple API calls?
-* How does the web API work?
-* If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
+2. Daarna wordt de fetch-methode gebruikt om gegevens op te halen van een externe API die de animes-inhoud geeft. Het fetch verzoek wordt verzonden naar de URL https://animechan.vercel.app/api/random.
+> fetch('https://animechan.vercel.app/api/random')
+
+3. Wanneer de API de gegevens terug stuurt, wordt er op de response een .json()-methode aangeroepen om de gegevens om te zetten van JSON-tekst naar javascript. Dit gebeurt via de eerste then-functie die aan de fetch-methode is gekoppeld.
+> .then(response => response.json())
+
+4. In het tweede then-blok wordt de data - het object dat de API heeft terug gestuurd - gebruikt om de inhoud van de HTML-elementen die we in stap 1 hebben geselecteerd, te wijzigen. data.anime, data.character en data.quote zijn de eigenschappen van het object die de waarden bevatten die moeten worden gekoppeld aan de h1, h2 en h3 elementen.
+> h1.innerHTML = data.anime;, h2.innerHTML = data.character; & h3.innerHTML = data.quote;
+
+5. De nieuwe gegevens worden vervolgens ingevoegd in de HTML-elementen met behulp van de innerHTML -eigenschap. Dit zorgt ervoor dat de wijziging van de inhoud van de h1, h2 en h3 elementen worden omgezet naar de client-side.
+
+6. De laatste stap is dat de geretourneerde data wordt gelogd naar de console, zodat we de waarden kunnen bekijken die door de API zijn geretourneerd. Dit gebeurt met de console.log()-methode die de data als argument accepteert.
+>  console.log(data);
+
 
 ![13782](https://user-images.githubusercontent.com/118122875/225277559-ccab64de-c543-417e-a362-0d70f4f6a73d.gif)
