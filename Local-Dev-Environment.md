@@ -49,3 +49,25 @@ Zo ziet mijn terminal er uit nadat ik in de preferences van de terminal de kleur
 <img width="564" alt="Screenshot 2023-03-15 at 13 59 32" src="https://user-images.githubusercontent.com/118122875/225316030-e9d37984-acef-4c00-99a7-3a738cb85369.png">
 
 ![2ad95ff99d0c29ae2e4811d8086c92af](https://user-images.githubusercontent.com/118122875/225273066-2cd88114-db0d-424b-bd41-3309458bcdf8.gif)
+
+### `Commando's voor de CLI`
+
+Tijdens dit project zijn er een paar belangrijke commando's die je super vaak gebruikt. Hieronder geef ik jou een toelichten over veel voorkomende commando's om goed door jouw terminal te kunnen navigeren.
+
+#### De belangrijkste commando's van `GIT`
+
+```
+
+git add . // om alle bestanden in de huidige directory aan te spreken
+git commit -m "message" // om een commit te maken en een message mee te geven
+git push // om het naar GitHub te sturen
+
+```
+
+#### De belangrijkste commando's van `NPM`
+
+```
+npm install // om alles in de node.js omgeving te installeren
+npm start // om het start script te beginnen. 
+
+```
