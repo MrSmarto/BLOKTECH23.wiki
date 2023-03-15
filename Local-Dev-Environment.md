@@ -59,15 +59,27 @@ Tijdens dit project zijn er een paar belangrijke commando's die je super vaak ge
 ```
 
 git add . // om alle bestanden in de huidige directory aan te spreken
-git commit -m "message" // om een commit te maken en een message mee te geven
-git push // om het naar GitHub te sturen
+git commit -m "message" // om een commit te doen en deze een bepaalde boodschap meegeven
+git push // om het naar jouw Github respository te sturen
 
 ```
 
 #### De belangrijkste commando's van `NPM`
 
 ```
-npm install // om alles in de node.js omgeving te installeren
-npm start // om het start script te beginnen. 
+npm install // om elke npm pakket te kunnen installeren
+npm start // Hiermee kan je jouw script opstarten om bijvoorbeeld de server aan te zetten
+
+```
+
+#### De belangrijkste commando's van `om te navigeren in de terminal`
+
+```
+ls // Geeft een lijst van files in je huidige directory
+cd // Hierdoor ga je het geselecteerde mapje in
+cd .. // Hierdoor ga je het geselecteerde mapje uit
+touch // Je kan hiermee een nieuw bestand aanmaken
+mkdir // Hiermee maak je een nieuwe map aan
+rm // Hiermee kan je iets verwijderen
 
 ```
