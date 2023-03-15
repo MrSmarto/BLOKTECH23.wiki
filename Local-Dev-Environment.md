@@ -41,10 +41,11 @@ Ik heb de volgende extensies gebruikt tijdens het schrijven van mijn applicatie.
 ## `CLI - Command Line Interface`
 
 De `CLI` ook wel de terminal genoemd is een belangrijke tool tijdens dit project. Je kan namelijk de terminal gebruiken om bepaalde commando's uit te voeren voor jouw applicatie, deze hebben voornamelijk inpact op de back-end code van de applicatie. De terminal is een plek waarin je informatie terug krijgt in een vorm waarbij er niet is gedacht aan vormgeving, waardoor het moeilijk kan zien om bepaalde informatie effectief te kunnen aflezen. De terminal ziet er zo uit zonder styling: 
+
 ![download](https://user-images.githubusercontent.com/118122875/225315580-82b94765-2883-432e-8560-ccb450a0a339.jpg)
 
 Zo ziet mijn terminal er uit nadat ik in de preferences van de terminal de kleuren heb veranderd. Hierdoor krijg ik meer visuele hierachie, waardoor ik makkelijk informatie kan aflezen van de terminal.
-<img width="564" alt="Screenshot 2023-03-15 at 13 59 32" src="https://user-images.githubusercontent.com/118122875/225316030-e9d37984-acef-4c00-99a7-3a738cb85369.png">
 
+<img width="564" alt="Screenshot 2023-03-15 at 13 59 32" src="https://user-images.githubusercontent.com/118122875/225316030-e9d37984-acef-4c00-99a7-3a738cb85369.png">
 
 ![2ad95ff99d0c29ae2e4811d8086c92af](https://user-images.githubusercontent.com/118122875/225273066-2cd88114-db0d-424b-bd41-3309458bcdf8.gif)
