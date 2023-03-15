@@ -1,16 +1,15 @@
-Versiebeheer is het proces van het beheren van wijzigingen aan een bestand zoals code in de loop van de tijd. Het stelt mij in staat om eerdere versies van mijn bestanden te bekijken en wijzigingen terug te draaien als dat nodig is door bijvoorbeeld een fout. Het is vooral belangrijk voor software-ontwikkeling, omdat het ontwikkelaars in staat stelt om samen te werken aan een code, zonder dat ze elkaars werk overschrijven. Het maakt het ook gemakkelijker om bugs te vinden en op te lossen en verbeteringen aan te brengen in de code.
+Versiebeheer is een proces van het beheren van wijzigingen aan een bestand zoals code in de loop van de tijd. Het stelt mij in staat om eerdere versies van mijn bestanden te bekijken of wijzigingen terug te draaien als dat nodig is door bijvoorbeeld een fout of bug. Het is vooral belangrijk voor software-ontwikkeling, omdat het ontwikkelaars en developers in staat stelt om samen te werken aan een code, zonder dat ze elkaars werk overschrijven. Het maakt het ook gemakkelijker om bugs te vinden en op te lossen en verbeteringen aan te brengen in de code.
 
 ## GIT | 
-
 Ik gebruik [GIT](https://git-scm.com/) voor deze applicatie.
 `Git is een populaire gedistribueerd versiebeheersysteem`
-> Dit betekent dat ontwikkelaar via GIT lokaal aanpassingen kunnen maken` 
+> Dit betekent dat gebruikers zoals developers via GIT lokaal aanpassingen kunnen maken` 
 
-Git wordt dus gebruikt om wijzigingen in code en bestanden bij te houden. Het is ontworpen om efficiënt te werken met grote en complexe code's en stelt ontwikkelaars in staat om lokaal wijzigingen aan te brengen en deze vervolgens te pushen naar een centrale repository. Git biedt ook functies zoals takken, waarmee ontwikkelaars kunnen werken aan verschillende versies van een code, zonder elkaar in de weg te zitten. Daarnaast kan je ook pull requests gebruiken, waarmee ik wijzigingen kan worden voorstellen voordat ze worden samengevoegd met de hoofdtak van de code.
+Git wordt dus gebruikt om wijzigingen in code en bestanden bij te houden. Het is ontworpen om efficiënt te werken met grote en complexe code's en stelt ontwikkelaars en developers in staat om lokaal wijzigingen aan te kunnen brengen en deze vervolgens te kunnen pushen naar een centrale repository. Git heeft ook functionaliteit dat je in verschillende takken, waarmee ontwikkelaars kunnen werken aan verschillende versies van een code, zonder elkaar in de weg te zitten. 
 
 ### Soortgelijke programmas's zoals GIT
 
-Ik vondt het wel interessant om onderzoek te doen naar de concurrenten van GIT. Voornamelijk omdat het vanuit school al besloten was om GIT te gebruiken. Er zijn dus verschillende concurrenten van Git op het gebied van versiebeheer. Hieronder volgen drie van de grootste concurrenten met een korte uitleg van de verschillen ten opzichte van Git:
+Ik vondt het wel interessant om onderzoek te doen naar de concurrenten van GIT. Voornamelijk omdat het vanuit school al besloten was om `GIT te gebruiken`. Er zijn dus verschillende concurrenten van Git op het gebied van versiebeheer. Hieronder volgen drie van de grootste concurrenten met een korte uitleg van de verschillen ten opzichte van Git:
 
 * `Subversion (SVN)`: Subversion is een centraal versiebeheersysteem in tegenstelling tot Git, dat een gedistribueerd versiebeheersysteem is. Dit betekent dat SVN een centrale server gebruikt om de codebase op te slaan en wijzigingen te beheren, terwijl Git ontwikkelaars in staat stelt om lokaal wijzigingen aan te brengen en deze vervolgens naar een centrale repository te pushen.
 
