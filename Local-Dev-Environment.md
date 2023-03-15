@@ -6,3 +6,6 @@ Write about your local development set-up.
 * Did you tweak your settings.json in your code editor do enable / disable features?
 * Do you have any custom dotfiles?
 * Did you change your CLI (shell), change your prompt, create aliases?
+
+
+![2ad95ff99d0c29ae2e4811d8086c92af](https://user-images.githubusercontent.com/118122875/225273066-2cd88114-db0d-424b-bd41-3309458bcdf8.gif)
