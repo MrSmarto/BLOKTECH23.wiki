@@ -22,6 +22,9 @@ Een voorbeeld van hoe EJS wordt toegepast:
 
 Ik heb dus besloten om [EJS](https://ejs.co/) te gebruiken voor mijn applicatie.
 
+![download](https://user-images.githubusercontent.com/118122875/225400554-7e080154-fc12-410b-b41c-c0cf627c5e56.png)
+
+
 
 
 
