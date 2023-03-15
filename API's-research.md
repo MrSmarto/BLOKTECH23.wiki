@@ -14,11 +14,29 @@ Animechan kan de volgende functies uitvoeren:
 4. [Get 10 random quotes](https://animechan.vercel.app/docs#10-quotes)
 5. [Get 10 quotes by anime title](https://animechan.vercel.app/docs#10quotes-by-anime)
 6. [Get 10 quotes by anime character](https://animechan.vercel.app/docs#10quotes-by-character)
-7. [Get all available anime names](https://animechan.vercel.app/docs#available-anime)New
-8. [Get all available character names](https://animechan.vercel.app/docs#available-characters)New
+7. [Get all available anime names](https://animechan.vercel.app/docs#available-anime)
+8. [Get all available character names](https://animechan.vercel.app/docs#available-characters)
 9. [Pagination](https://animechan.vercel.app/docs#pagination)
 
 Ik heb uiteindelijk gekozen om nummer 1. [Get a random quote](https://animechan.vercel.app/docs#random-quote) uit te werken voor mijn applicatie. Deze API is terug te vinden in de homepagina. 
+
+Hieronder vindt je de code die ik heb gebruikt voor mijn `API`:
+
+```javascript
+const h1 = document.querySelector('section:nth-of-type(3) h1');
+const h2 = document.querySelector('section:nth-of-type(3) h2');
+const h3 = document.querySelector('section:nth-of-type(3) h3');
+
+fetch('https://animechan.vercel.app/api/random')
+    .then(response => response.json())
+    .then(data => {
+  console.log(data);
+  h1.innerHTML = data.anime;
+  h2.innerHTML = data.character;
+  h3.innerHTML = data.quote;
+})
+
+```
 
 
 Write about what client or third party you researched and why you used specific API's for your feature.
