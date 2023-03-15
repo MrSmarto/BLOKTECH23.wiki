@@ -58,3 +58,6 @@ git commit -m “ik heb net aanpassingen gemaakt aan mijn version control respos
 
 * Typ dan: `git push`
 > is een Git-commando dat ik gebruik om lokale commits en wijzigingen in een mijn lokale Git-repository naar github te sturen.
+
+![tanjiro-anime-fight](https://user-images.githubusercontent.com/118122875/225266469-7e25c162-b970-4da2-9998-5eb22949f1c6.gif)
+
