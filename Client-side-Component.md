@@ -1,19 +1,23 @@
-Een client-side component is een code dat wordt uitgevoerd op mijn computer. server-side in plaats van op de server waar de website of applicatie wordt gehost. Het wordt meestal geschreven in talen zoals HTML, CSS en JavaScript.
+Eigenlijk zijn client side componenten stukken coden die wordt uitgevoerd vanuit een device van een persoon, wat totaal verschillend is dan als hoe het op een server zou werken. Client side componenten bestaan voornamelijk uit deze drie talen:
 
-Wanneer een gebruiker een website bezoekt, wordt de code van de website gedownload naar hun computer. Als de website client-side components bevat, worden deze componenten ook gedownload en uitgevoerd op de computer van de gebruiker.
+* HTML
+* CSS
+* JAVASCRIPT
 
-Client-side components kunnen verschillende functies hebben, zoals het tonen van interactieve elementen zoals knoppen en formulieren, het tonen van multimedia-inhoud zoals afbeeldingen en video's, en het uitvoeren van complexe berekeningen en animaties.
+Dit zorgd ervoor dat er interactieve functies gemaakt kunnen worden en deze kunnen implementeren op een website. Je kan met deze programmeer taal erg creatief omgaan door bijvoorbeeld deze dingen te doen:
 
-Doordat client-side components op de computer van de gebruiker worden uitgevoerd, kunnen ze de prestaties van de website verbeteren doordat er minder verzoeken naar de server worden gestuurd. Dit kan ook de gebruikerservaring verbeteren door het verminderen van de laadtijd en het verhogen van de reactiesnelheid.
+* formulieren maken
+* animaties toevoegen
+* overgangen maken
+* knoppen maken
+* toffe effecten gebruiken
 
-Client-side components worden veel gebruikt in moderne webapplicaties en websites, en zijn een belangrijk onderdeel van de ontwikkeling van moderne webtechnologieën.
+Hier grootste doel van javascript is om de gebruikerservaring interactief te maken voor het web. In mijn ontwerp heb ik eigenlijk geprobeerd om zo min mogelijk client side javascript te gebruiken. Puur omdat ik mijn applicatie heb gemaakt met het idee [progressive enchancement](https://github.com/MrSmarto/BLOKTECH23/wiki/Progressive-Enhancement) in mijn achterhoofd. Natuurlijk is het fijn om als toetje voor je applicatie toffe interactieve elementen toe te voegen. In mijn geval heb ik een [API](https://github.com/MrSmarto/BLOKTECH23/wiki/API's-research) geimplementeerd in mijn app, dit heb ik aan de client side gedaan.
 
-Explain how your client-side progressive enhancement works.
+Daarnaast heb ik wel wat toffe elementen toegevoegd met [CSS] namelijk:
 
-* What client-side JavaScript are you using? Explain your code.
-* What features of ES6 are you using?
-* What did you enhance with CSS?
-* What is the fallback when JavaScript is not being used?
-* How is browser support? Does the feature work in all browsers?
+* animatie - op de homepagina (zero-state)
+* animatie - op de 404pagina (error-state)
+
 
 ![luffy-luffy-one-piece](https://user-images.githubusercontent.com/118122875/225277810-70fad1f5-7790-40a4-bdec-31c03891f5ce.gif)
