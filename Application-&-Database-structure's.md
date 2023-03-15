@@ -18,6 +18,9 @@ De data voor de bovenstaande pagina's sla ik op in een database, hiervoor gebrui
 | photo: | (example: "onepiece.jpg") | 
 | ID: | (I recommend you to use number like: 1,2,3....) | 
 
-De data van deze database gebruik ik voor de homepagina en de detailpagina. Doormiddel van een javascript template EJS te gebruiken kan ik zelf aangeven welke data ik wil gebruiken voor een specifiek ejs component. Hierdoor kan ik alle informatie die in de database gebruiken hoe ik wil. Vervolgens gebruik ik de tweede database om de opgeslagen anime's op te slaan. Dit kan een gebruiker doen door op de detailspagina de anime op te slaan. Deze wordt dan weergeven in de account pagina van de gebruiker.
+De data van deze database gebruik ik voor de homepagina en de detailpagina. Doormiddel van een javascript template EJS te gebruiken kan ik zelf aangeven welke data ik wil gebruiken voor een specifiek ejs component.
+> zoals je in het bovenstaande voorbeeld kan zien heb ik elk data element een unieke ID gegeven waardoor ik die specifieke film kan selecteren
+
+Hierdoor kan ik alle informatie die in de database gebruiken hoe ik wil. Vervolgens gebruik ik de tweede database om de opgeslagen anime's op te slaan. Dit kan een gebruiker doen door op de detailspagina de anime op te slaan. Deze wordt dan weergeven in de account pagina van de gebruiker.
 
 ![tj-attack-on-titan](https://user-images.githubusercontent.com/118122875/225275612-6789e08f-2889-4181-9d09-299681c894ee.gif)
