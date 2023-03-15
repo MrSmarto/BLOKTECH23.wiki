@@ -12,16 +12,39 @@ Ik heb gekozen om [Visual Studio Code](https://code.visualstudio.com/) ookwel `V
 * [In deze link zie je dat `VSC` 11# van de 15 staat](https://kinsta.com/nl/blog/beste-teksteditors/)
 * [In deze link zie je dat `VSC` 1# van de 16 staat](https://www.elegantthemes.com/blog/resources/best-code-editors)
 
-`In het algemeen zijn er dus ook veel andere mensen die het eens zijn dat `VSC` 1 van de beste text editors op de markt is.`
+`In het algemeen zijn er dus ook veel andere mensen die het eens zijn dat VSC 1 van de beste text editors op de markt is.`
 
+## `Extentensies`
 
+Je hebt de mogelijkheid om voor jezelf de best mogelijke schrijf omgeving te geven door extensies te gebruiken. In Visual Studio Code kan je heel gemakkelijk een extensies downloaden en installeren. Er zijn veel verschillende extensies denk bijvoorbeeld aan: 
 
-* What code editor do you use and why? Tried any different editor?
-* What themes and fonts are you using and why?
-* Do you use any specific extensions that you find handy?
-* Did you tweak your settings.json in your code editor do enable / disable features?
-* Do you have any custom dotfiles?
-* Did you change your CLI (shell), change your prompt, create aliases?
+* Functions
+* fonts
+* Formatters
+* Linters
+* Color theme's 
+
+Ik heb de volgende extensies gebruikt tijdens het schrijven van mijn applicatie.
+
+1. Atom One Dark Theme 
+> Dit is een extensie die het kleur thema van je gehele visual studio code editor veranderd in een ander kleur thema
+
+2. Prettier - Code formatter
+> Dit is een extensie die je code netjes en geordend houdt
+
+3. ESLint - Code linter
+> Dit is een extensie die fouten in je code kan herkennen en deze aangeeft 
+
+4. Live Share 
+> Dit is een extensie die ervoor zorgt dat je aanpassingen in jouw code direct kan zien op het web.
+
+## `CLI - Command Line Interface`
+
+De `CLI` ook wel de terminal genoemd is een belangrijke tool tijdens dit project. Je kan namelijk de terminal gebruiken om bepaalde commando's uit te voeren voor jouw applicatie, deze hebben voornamelijk inpact op de back-end code van de applicatie. De terminal is een plek waarin je informatie terug krijgt in een vorm waarbij er niet is gedacht aan vormgeving, waardoor het moeilijk kan zien om bepaalde informatie effectief te kunnen aflezen. De terminal ziet er zo uit zonder styling: 
+![download](https://user-images.githubusercontent.com/118122875/225315580-82b94765-2883-432e-8560-ccb450a0a339.jpg)
+
+Zo ziet mijn terminal er uit nadat ik in de preferences van de terminal de kleuren heb veranderd. Hierdoor krijg ik meer visuele hierachie, waardoor ik makkelijk informatie kan aflezen van de terminal.
+<img width="564" alt="Screenshot 2023-03-15 at 13 59 32" src="https://user-images.githubusercontent.com/118122875/225316030-e9d37984-acef-4c00-99a7-3a738cb85369.png">
 
 
 ![2ad95ff99d0c29ae2e4811d8086c92af](https://user-images.githubusercontent.com/118122875/225273066-2cd88114-db0d-424b-bd41-3309458bcdf8.gif)
