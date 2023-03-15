@@ -6,3 +6,5 @@ Write about what client or third party you researched and why you used specific 
 * Did the API hav exactly the data you were looking for or did you need to combine multiple API calls?
 * How does the web API work?
 * If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
+
+![13782](https://user-images.githubusercontent.com/118122875/225277559-ccab64de-c543-417e-a362-0d70f4f6a73d.gif)
