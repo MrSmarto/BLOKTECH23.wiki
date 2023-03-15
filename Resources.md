@@ -2,15 +2,27 @@
 
 Hierin vindt je de bronnen die ik heb gebruikt per hoofdstuk.
 
+## Algemeen
+* Docent: Ivo Nijhuis (project-tech)
+* Docent: Robert Spier (front-end)
+* Docent: Janno Kapritsias (back-end)
+* Medestudenten: TEC1
+* [ChatGTP](https://chat.openai.com/)
+
 ## Concept 
 
 ### [Idea & Concept](https://github.com/MrSmarto/BLOKTECH23/wiki/Idea-&-Concept)
-* https://github.com/cmda-bt
+* [GITHUB](https://github.com/cmda-pt)
+* [Crunchy roll](https://www.crunchyroll.com/offer-premium?utm_source=google&utm_medium=paid_cr&utm_campaign=CR-Paid_Google_Web_Conversion_Europe_(non-UK-IE)_SC_ALL_Trademark_SVOD&utm_term=crunchyroll&referrer=google_paid_cr_CR-Paid_Google_Web_Conversion_Europe_(non-UK-IE)_SC_ALL_Trademark_SVOD&gclid=Cj0KCQjw2cWgBhDYARIsALggUhoTiH3wULRDrWXITAVHjGlumEnR74BLA66smMT7g4P_iype4X1-tN0aAmOkEALw_wcB)
 
 ### [Competition Documentation](https://github.com/MrSmarto/BLOKTECH23/wiki/Competition-documentation)
-* https://github.com/cmda-bt
+* [GITHUB](https://github.com/cmda-pt)
+* [Crunchy roll](https://www.crunchyroll.com/offer-premium?utm_source=google&utm_medium=paid_cr&utm_campaign=CR-Paid_Google_Web_Conversion_Europe_(non-UK-IE)_SC_ALL_Trademark_SVOD&utm_term=crunchyroll&referrer=google_paid_cr_CR-Paid_Google_Web_Conversion_Europe_(non-UK-IE)_SC_ALL_Trademark_SVOD&gclid=Cj0KCQjw2cWgBhDYARIsALggUhoTiH3wULRDrWXITAVHjGlumEnR74BLA66smMT7g4P_iype4X1-tN0aAmOkEALw_wcB)
+* [NETFLIX](https://www.netflix.com/browse)
+* [gogoanime](https://ww4.gogoanimes.org/)
 
 ### [Target Audience](https://github.com/MrSmarto/BLOKTECH23/wiki/Target-Audience)
+* [GITHUB](https://github.com/cmda-pt)
 * https://github.com/cmda-bt
 
 ### [Job Stories](https://github.com/MrSmarto/BLOKTECH23/wiki/Job-Stories)
