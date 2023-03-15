@@ -53,6 +53,8 @@ Ik zal je stapsgewijs uitleggen wat er in mijn code hierboven gebeurd:
 > h1.innerHTML = data.anime;, h2.innerHTML = data.character; & h3.innerHTML = data.quote;
 
 5. De nieuwe gegevens worden vervolgens ingevoegd in de HTML-elementen met behulp van de innerHTML -eigenschap. Dit zorgt ervoor dat de wijziging van de inhoud van de h1, h2 en h3 elementen worden omgezet naar de client-side.
+<img width="150" alt="Screenshot 2023-03-15 at 21 51 44" src="https://user-images.githubusercontent.com/118122875/225439531-e353a229-de8f-4296-bb72-eaed420b40d1.png">
+
 
 6. De laatste stap is dat de geretourneerde data wordt gelogd naar de console, zodat we de waarden kunnen bekijken die door de API zijn geretourneerd. Dit gebeurt met de console.log()-methode die de data als argument accepteert.
 >  console.log(data);
