@@ -1,7 +1,8 @@
 Versiebeheer is het proces van het beheren van wijzigingen aan een bestand zoals code in de loop van de tijd. Het stelt mij in staat om eerdere versies van mijn bestanden te bekijken en wijzigingen terug te draaien als dat nodig is door bijvoorbeeld een fout. Het is vooral belangrijk voor software-ontwikkeling, omdat het ontwikkelaars in staat stelt om samen te werken aan een code, zonder dat ze elkaars werk overschrijven. Het maakt het ook gemakkelijker om bugs te vinden en op te lossen en verbeteringen aan te brengen in de code.
 
-## GIT | Hiermee werk ik
+## GIT | 
 
+Ik gebruik [GIT](https://git-scm.com/) voor deze applicatie.
 `Git is een populaire gedistribueerd versiebeheersysteem`
 > Dit betekent dat ontwikkelaar via GIT lokaal aanpassingen kunnen maken` 
 
@@ -26,6 +27,26 @@ GitHub biedt ook functies zoals:
 * pull requests 
 
 Die ontwikkelaars in staat stellen om wijzigingen voor te stellen en feedback te krijgen van collega's voordat deze worden samengevoegd met de hoofdtak van de code. `Dit maakt het gemakkelijker om te werken aan grote projecten met meerdere ontwikkelaars`.
+
+### GIT strategie
+
+Eigenlijk probeer ik zoveel mogelijk te commiten. Dit heb ik in `week 1` besloten omdat ik erachter kwam dat ik niet aan mijn code kon werken zolang mijn werk folder op mijn icloud staat. Hierdoor heb ik de keuze gemaakt om mijn blokTECH mapje waarin ik werk, gewoon lokaal op mijn computer te hebben zonder dat deze veilig op de cloud staat. Hierdoor leek mij handig om zoveel mogelijk commits te maken, zodat mijn code op github het meest recente werk is. Hierdoor kon ik ook voorkomen dat:
+
+* Ik teveel wijzigingen in 1 commit doorgeef, waardoor dit onoverzichtelijk is
+* na week 3 kwam ik erachter dat het handig is om een duidelijke naam aan je commit te geven. Zodat andere het ook begrijpen
+* Zo kort mogelijk
+
+### Hoe werkt GIT?
+
+Zorgt ervoor dat je eerst jouw terminal opent op het device waarmee jij werkt. Zorg er dan voor dat je de onderstaande [tutorial](https://gitprotect.io/blog/git-and-github-guide-for-the-beginners/?utm_campaign=Search%20GitProtect&utm_source=google&utm_medium=cpc&utm_content=Dynamic%20Ads&utm_term=&campaignid=19346890731&adgroupid=145500399060&adid=648439979956&gclid=Cj0KCQjw2cWgBhDYARIsALggUhpJpEycBmdAQc35iEjVHAa7V3jJANgz_6KrkZ3rSOxcmQ5nUY5v8MIaAtKTEALw_wcB) volgt:
+
+* Zorg dat je de juiste folder in de terminal zit. 
+> Gebruik bijvoorbeeld de commands `ls` & `cd` om te navigeren.
+* Eenmaal in de juiste map typ je: `git add .`
+> Zorgt TEST 
+* Typ dan: `git commit -m “bericht”`
+> Zorgt TEST 
+* Typ dan: `git push`
 
 
 ## Git
