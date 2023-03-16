@@ -8,7 +8,7 @@ Hierin vindt je de bronnen die ik heb gebruikt per hoofdstuk.
 * Docent: Janno Kapritsias (back-end)
 * Medestudenten: TEC1
 * Design with canva. (1BC). Canva. https://www.canva.com/
-* [ChatGTP](https://chat.openai.com/)
+* `INSPIRATIE & INZICHT`[ChatGTP](https://chat.openai.com/)
 * `AFBEELDINGEN` Flaticon. (z.d.). Choose among 221,235 packs of vector icons. https://www.flaticon.com/packs
 * `GIFS` R. (2022b, augustus 9). Anime-gif’s | Tenor. Tenor. https://tenor.com/nl/search/anime-gifs
 
