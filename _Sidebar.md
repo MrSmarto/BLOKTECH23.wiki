@@ -26,12 +26,7 @@
 * [Client-side Component](https://github.com/MrSmarto/BLOKTECH23/wiki/Client-side-Component)
 * [404 Error](https://github.com/MrSmarto/BLOKTECH23/wiki/404-Error)
 
-## Summary | 
+## Summary & Metadata | 
 * [Week 1](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-1)
 * [Week 2](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-2)
-* [Week 3](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-3)
-* [Week 4](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-4)
-
-## Meta | 
-* [Process](https://github.com/MrSmarto/BLOKTECH23/wiki/Process)
 * [Resources](https://github.com/MrSmarto/BLOKTECH23/wiki/Resources)
