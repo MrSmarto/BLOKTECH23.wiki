@@ -18,11 +18,11 @@ Hierin vindt je de bronnen die ik heb gebruikt per hoofdstuk.
 
 `Specifieke informatie:`
 
-### Job story
+### [Job Stories](https://github.com/MrSmarto/BLOKTECH23/wiki/Job-Stories)
 * Klement, A. (2018a, juni 20). 5 Tips For Writing A Job Story - Jobs to be Done. Medium. https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9
 * Klement, A. (2018, 3 juli). Replacing The User Story With The Job Story - Jobs to be Done. Medium. https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
 
-### Requirementlijst
+### [Requirements](https://github.com/MrSmarto/BLOKTECH23/wiki/Requirements)
 * Agile Business. (z.d.). Chapter 15: Requirements and user stories. https://www.agilebusiness.org/dsdm-project-framework/requirements-and-user-stories.html
 
 ## Configuration
@@ -33,7 +33,7 @@ Hierin vindt je de bronnen die ik heb gebruikt per hoofdstuk.
 
 `Specifieke informatie:`
 
-### Versie beheer
+### [Version Control](https://github.com/MrSmarto/BLOKTECH23/wiki/Version-Control)
 * Git. (z.d.). https://git-scm.com/
 * Atlassian. (z.d.). Getting Git Right. https://www.atlassian.com/git
 * An Intro to Git and GitHub for Beginners (Tutorial). (z.d.). https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
@@ -41,18 +41,18 @@ Hierin vindt je de bronnen die ik heb gebruikt per hoofdstuk.
 * Mercurial SCM. (z.d.). https://www.mercurial-scm.org/
 * Atlassian. (z.d.-c). Perforce naar Git: waarom de overstap? | Atlassian. https://www.atlassian.com/nl/git/tutorials/perforce-git
 
-### Local Dev Environment
+### [Local Dev Environment](https://github.com/MrSmarto/BLOKTECH23/wiki/Local-Dev-Environment)
 * Visual Studio Code - Code Editing. Redefined. (2021, 3 november). https://code.visualstudio.com/
 * A. (2022, 3 februari). Wat is een Command Line Interface en waarom heb ik er één nodig? INNOV8ION. https://innov8ion.nl/blog/wat-is-een-command-line-interface-en-waarom-heb-ik-er-een-nodig-2/
 * Prettier · Opinionated Code Formatter. (z.d.). https://prettier.io/
 * Find and fix problems in your JavaScript code - ESLint - Pluggable JavaScript Linter. (2023, 10 maart). https://eslint.org/
 
-### Linters and Standards
+### [Linters and Standards](https://github.com/MrSmarto/BLOKTECH23/wiki/Linters-and-Standards)
 * Find and fix problems in your JavaScript code - ESLint - Pluggable JavaScript Linter. (2023, 10 maart). https://eslint.org/
 * Home | Stylelint. (z.d.). https://stylelint.io/
 * Kovalyov, A. (z.d.). JSHint, a JavaScript Code Quality Tool. https://jshint.com/
 
-### Deployement
+### [Deployment](https://github.com/MrSmarto/BLOKTECH23/wiki/Deployment)
 * U. (2021, 27 augustus). What is Deployment? https://umbraco.com/knowledge-base/deployment/
 * Wat is hosting? (2022, 18 oktober). one.com. https://www.one.com/nl/webhosting/wat-is-hosting
 * Cloud 66 vs Heroku | Cloud 66. (z.d.). https://www.cloud66.com/compare/cloud66-vs-heroku/?utm_source=g&utm_medium=a&utm_campaign=R-heroku0321&gclid=Cj0KCQjw2cWgBhDYARIsALggUhprUdYd_oXG9dR9dcKn-Y1o6z0kFi-9Fyy0m8InjMGmpU0RzudZY8waAgA7EALw_wcB
@@ -62,7 +62,7 @@ Hierin vindt je de bronnen die ik heb gebruikt per hoofdstuk.
 * What is PaaS (Platform-as-a-Service)?  | IBM. (z.d.). https://www.ibm.com/topics/paas#:~:text=PaaS%2C%20or%20Platform%2Das%2Da%2DService%2C%20is,maintaining%20that%20platform%20on%2Dpremises.
 * What is IaaS (Infrastructure-as-a-Service)? | IBM. (z.d.). https://www.ibm.com/topics/iaas#:~:text=the%20next%20step-,What%20is%20IaaS%20(Infrastructure%2Das%2Da%2DService)%3F,as%2Dyou%2Dgo%20basis.
 
-### Dev Dependencies & Dependencies
+### [Dev Dependencies & Dependencies](https://github.com/MrSmarto/BLOKTECH23/wiki/Dev-Dependencies-&-Dependencies)
 * What is npm. (z.d.). https://www.w3schools.com/whatis/whatis_npm.asp
 * Package.json | Studieanker. (z.d.). https://www.studieanker.be/node/ch5-package.json.html#het-bestand-package-json
 * npm: body-parser. (z.d.). npm. https://www.npmjs.com/package/body-parser
