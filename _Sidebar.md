@@ -24,6 +24,7 @@
 * [Progressive Enhancement](https://github.com/MrSmarto/BLOKTECH23/wiki/Progressive-Enhancement)
 * [API's research](https://github.com/MrSmarto/BLOKTECH23/wiki/API's-research)
 * [Client-side Component](https://github.com/MrSmarto/BLOKTECH23/wiki/Client-side-Component)
+* [404 Error](https://github.com/MrSmarto/BLOKTECH23/wiki/404-Error)
 
 ## Summary | 
 * [Week 1](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-1)
