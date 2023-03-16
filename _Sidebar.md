@@ -25,7 +25,12 @@
 * [API's research](https://github.com/MrSmarto/BLOKTECH23/wiki/API's-research)
 * [Client-side Component](https://github.com/MrSmarto/BLOKTECH23/wiki/Client-side-Component)
 
+## Summary | 
+* [Week 1](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-1)
+* [Week 2](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-2)
+* [Week 3](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-3)
+* [Week 4](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-4)
+
 ## Meta | 
-* [Feedback](https://github.com/MrSmarto/BLOKTECH23/wiki/Feedback)
 * [Process](https://github.com/MrSmarto/BLOKTECH23/wiki/Process)
 * [Resources](https://github.com/MrSmarto/BLOKTECH23/wiki/Resources)
