@@ -1,11 +1,18 @@
 ## HiFi Wireframes | Week 1
 
-Natuurlijk moest ik eerst mijn applicatie visualizeren zodat ik een beeld heb van wat ik wil. Dit heb ik gedaan door een HiFi wireframe te maken. Waarom HiFi?
+Natuurlijk moest ik eerst mijn applicatie visualizeren zodat ik een beeld heb van wat ik wil. Dit heb ik gedaan door een wireframe te maken. 
+In de les heb ik voor mezelf een simpele schets getekend van hoe mijn applicatie er ongeveer uit moet zien. Zie die hieronder:
+
+### LoFi wireframe:
+
+![Ontwerp zonder titel (3)](https://user-images.githubusercontent.com/118122875/225757010-c6b303ce-92c2-40b7-b83e-a4803582b432.png)
+
+### HiFi wireframes:
+
+Waarom HiFi?
 * Om mij een duidelijk beeld te geven van de potentie
 * Meer details, meer duidelijkheid van mijn applicatie. Waardoor ik tijdens het process op eventuele inspiratie kan komen voor verbeteringen.
 * Ik maak het hierdoor makkelijker voor mezelf.
-
-### Hieronder de HiFi wireframes:
 
 1. Home pagina | EMPTY-STATE
 <img width="150" alt="Empty state" src="https://user-images.githubusercontent.com/118122875/219976993-3d87f063-ae49-4d63-9f0b-cd5889603502.jpg">
