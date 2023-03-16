@@ -35,5 +35,6 @@ Hierdoor kan de server niet de juiste bestanden doorsturen en krijg je vaak een 
 
 In deze pagina beweegt de tekst: `Deze pagina bestaat niet, keer terug` door middel van een CSS animatie.
 
+### 5xx Serverfout protocol
 
-5xx Serverfout: Geeft aan dat er een fout is opgetreden aan de kant van de server. Een veelvoorkomende statuscode is 500, wat betekent dat er een interne fout is opgetreden bij de server.
+Geeft aan dat er een fout is opgetreden aan de kant van de server. Een veelvoorkomende statuscode is 500, wat betekent dat er een interne fout is opgetreden bij de server.
