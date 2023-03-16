@@ -27,6 +27,6 @@
 * [Client-side Component](https://github.com/MrSmarto/BLOKTECH23/wiki/Client-side-Component)
 
 ## Summary & Metadata | 
+* [Resources](https://github.com/MrSmarto/BLOKTECH23/wiki/Resources)
 * [Week 1](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-1)
 * [Week 2](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-2)
-* [Resources](https://github.com/MrSmarto/BLOKTECH23/wiki/Resources)
