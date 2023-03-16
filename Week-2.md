@@ -4,10 +4,10 @@ In week twee moesten wij opzoek gaan naar populaire repositories op Github. Om o
 
 Ik kwam op de volgende repositories:
 
-1. [chatGPT] (https://github.com/f/awesome-chatgpt-prompts)
-2. [30 days JS] (https://github.com/Asabeneh/30-Days-Of-JavaScript)
-3. [Chess] (https://github.com/timburgan/timburgan)
-4. [Help Ukraine] (https://github.com/sindresorhus/awesome)
+1. [chatGPT](https://github.com/f/awesome-chatgpt-prompts)
+2. [30 days JS](https://github.com/Asabeneh/30-Days-Of-JavaScript)
+3. [Chess](https://github.com/timburgan/timburgan)
+4. [Help Ukraine](https://github.com/sindresorhus/awesome)
 
 Dingen die ze overeen hebben:
 
