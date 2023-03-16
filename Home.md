@@ -8,7 +8,7 @@ Kom hier meer te weten over mijn individuele opdracht voor mijn project tech app
 Het concept, configurations, server-side code en client-side code
 ```
 
-Onder elke pagina vindt je een leuke willekeurige anime `GIF` 
+`Onder elke pagina vindt je een leuke willekeurige anime GIF` 
 
 ![5548112](https://user-images.githubusercontent.com/118122875/225372593-6f2a6d13-c155-4fbc-a905-e98bc5682b6a.png)
 
