@@ -19,12 +19,12 @@
 ## Server-side | 
 * [Templating engine](https://github.com/MrSmarto/BLOKTECH23/wiki/Templating-engine)
 * [Application & Database structure's](https://github.com/MrSmarto/BLOKTECH23/wiki/Application-&-Database-structure's)
+* [HTTP Status](https://github.com/MrSmarto/BLOKTECH23/wiki/HTTP-Status)
 
 ## Client-side | 
 * [Progressive Enhancement](https://github.com/MrSmarto/BLOKTECH23/wiki/Progressive-Enhancement)
 * [API's research](https://github.com/MrSmarto/BLOKTECH23/wiki/API's-research)
 * [Client-side Component](https://github.com/MrSmarto/BLOKTECH23/wiki/Client-side-Component)
-* [HTTP Status](https://github.com/MrSmarto/BLOKTECH23/wiki/HTTP-Status)
 
 ## Summary & Metadata | 
 * [Week 1](https://github.com/MrSmarto/BLOKTECH23/wiki/Week-1)
