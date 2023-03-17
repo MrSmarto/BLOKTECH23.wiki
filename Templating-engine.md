@@ -12,10 +12,10 @@ De leraren van blok TECH hebben ook allemaal een andere persoonlijke voorkeur. W
 
 ## Hoe werkt het dan op mijn code?
 
-1. In het bestand `server.js` worden de nodige NPM pakketjes geinstallerd, zoals: 
+`1.` In het bestand `server.js` worden de nodige NPM pakketjes geinstallerd, zoals: 
 > express, `ejs`, MongoDB, dotenv en body-parser.
 
-2. Vervolgens configureer ik de middleware:
+`2.` Vervolgens configureer ik de middleware:
 * express.static() 
 > Wordt gebruikt om de map public te definiëren als de locatie voor statische bestanden zoals CSS en afbeeldingen.
 
@@ -25,7 +25,7 @@ De leraren van blok TECH hebben ook allemaal een andere persoonlijke voorkeur. W
 * De view engine wordt ingesteld op EJS.
 > zodat je werkt folder EJS herkend
 
-3. Er zijn verschillende routes gedefinieerd, waaronder:
+`3.` Er zijn verschillende routes gedefinieerd, waaronder:
 * De `get` route voor de homepagina. Hier worden de films opgehaald uit de database en doorgegeven aan de `index.ejs` template.
 
 * De `get` route voor de detailpagina. Hier wordt het ID van de film uit de URL parameters gehaald en gebruikt om de bijbehorende gegevens op te halen uit de database. De filmgegevens worden vervolgens doorgegeven aan de `detailspagina.ejs` template.
@@ -36,14 +36,14 @@ De leraren van blok TECH hebben ook allemaal een andere persoonlijke voorkeur. W
 
 * De `post` route voor het verwijderen van een opgeslagen film. Hier wordt het ID van de te verwijderen film uit het POST-verzoek gehaald en gebruikt om de film te verwijderen uit de database. De gebruiker wordt vervolgens doorgestuurd naar de `accountpagina`.
 
-4. De `index.ejs`, `detailspagina.ejs` en `account.ejs` templates bevatten HTML en EJS-syntaxs die worden gebruikt om de dynamische inhoud van de pagina's te genereren. EJS maakt het mogelijk om variabelen en JavaScript-code te gebruiken binnen de HTML. In deze templates worden de films en opgeslagen films weergegeven op basis van de gegevens die zijn doorgegeven vanuit de routes. Bijvoorbeeld: 
+`4.` De `index.ejs`, `detailspagina.ejs` en `account.ejs` templates bevatten HTML en EJS-syntaxs die worden gebruikt om de dynamische inhoud van de pagina's te genereren. EJS maakt het mogelijk om variabelen en JavaScript-code te gebruiken binnen de HTML. In deze templates worden de films en opgeslagen films weergegeven op basis van de gegevens die zijn doorgegeven vanuit de routes. Bijvoorbeeld: 
 
 ```EJS
 <% for(let i=0; i<films.length; i++) { %> ... <% } %>
 ```
 `om een lijst met films te genereren`.
 
-5. Om de templates te renderen, worden de bijbehorende EJS-bestanden gerenderd door middel van `res.render()`. In de routes wordt de juiste template geladen met de gegevens die moeten worden weergegeven. Bijvoorbeeld: 
+`5.` Om de templates te renderen, worden de bijbehorende EJS-bestanden gerenderd door middel van `res.render()`. In de routes wordt de juiste template geladen met de gegevens die moeten worden weergegeven. Bijvoorbeeld: 
 
 ```Javascript
 res.render('index.ejs', {
