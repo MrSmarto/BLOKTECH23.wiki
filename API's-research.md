@@ -25,7 +25,7 @@ Daarna selecteer ik alle afbeeldingen met de class .lazy-image en deze sla ik op
 <img width="859" alt="Screenshot 2023-04-06 at 12 09 22" src="https://user-images.githubusercontent.com/118122875/230346457-f62d4b0b-6d22-4137-b46f-31859fcbbbc7.png">
 
 
-## Gekozen `API`
+## Anime `API` animechan
 
 Ik heb natuurlijk een applicatie gebouwd rondom het thema anime, daarom ging ik ook opzoek naar een API die kan bijdragen aan dit concept. Ik heb vervolgens een gratis API gevonden genaamd: Animechan
 
