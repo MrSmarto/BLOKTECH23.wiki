@@ -6,14 +6,6 @@ Via de webzite [mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API) k
 
 Op `index.ejs` heb ik twee nieuwe stukjes toegevoegd over deze API. Daarnaast maak ik ook gebruik van de document.addEventListener("DOMContentLoaded") functie die ervoor zorgt dat mijn pagina eerst wacht totdat alle html is geladen.
 
-### Video pauzeren/afspelen
-
-* De video stopt met afspelen als deze uit het scherm (observer) gaat. Maar speelt zichzelf verder af zodra de video weer in beeld is. Om dit te laten werken maak ik gebruik van: `initObserver()` die bij houdt of de video in het beeld zit. In `initObserver()` kan je opties opstellen die bepalen wanneer de video als zichtbaar word gezien, in mijn geval is dat `threshold` van 0.5, de video moet 50% in het beeld zijn op als zichtbaar te worden gezien.
-
-* Daarna maak ik een functie genaamd observerCallback, die wordt uitgevoerd wanneer de zichtbaarheid van de video verandert. Deze functie controleert of de video zichtbaar is met `entry.isIntersecting`. Als de video zichtbaar is, wordt de video afgespeeld met video.play() en wordt er een bericht naar de console gelogd. Als de video niet zichtbaar is, wordt de video gepauzeerd met video.pause() en wordt er een ander bericht naar de console gelogd.
-
-<img width="858" alt="Screenshot 2023-04-06 at 12 09 04" src="https://user-images.githubusercontent.com/118122875/230346426-7062b5cd-00c2-4ed2-bcdd-6679132304e6.png">
-
 ### Foto inladen zodra het in de view zit
 
 De lazyLoadImagesCallback functie controleert of de afbeelding in de vieuwport zitten. Als een afbeelding in beeld komt (zichtbaar wordt op het scherm), veranderen ik de bron van de afbeelding naar de echte afbeelding met img.src = img.dataset.src. Dit zorgt ervoor dat de afbeelding pas wordt geladen als deze zichtbaar is. 
@@ -24,6 +16,119 @@ Daarna selecteer ik alle afbeeldingen met de class .lazy-image en deze sla ik op
 
 <img width="859" alt="Screenshot 2023-04-06 at 12 09 22" src="https://user-images.githubusercontent.com/118122875/230346457-f62d4b0b-6d22-4137-b46f-31859fcbbbc7.png">
 
+### Video pauzeren/afspelen
+
+* De video stopt met afspelen als deze uit het scherm (observer) gaat. Maar speelt zichzelf verder af zodra de video weer in beeld is. Om dit te laten werken maak ik gebruik van: `initObserver()` die bij houdt of de video in het beeld zit. In `initObserver()` kan je opties opstellen die bepalen wanneer de video als zichtbaar word gezien, in mijn geval is dat `threshold` van 0.5, de video moet 50% in het beeld zijn op als zichtbaar te worden gezien.
+
+* Daarna maak ik een functie genaamd observerCallback, die wordt uitgevoerd wanneer de zichtbaarheid van de video verandert. Deze functie controleert of de video zichtbaar is met `entry.isIntersecting`. Als de video zichtbaar is, wordt de video afgespeeld met video.play() en wordt er een bericht naar de console gelogd. Als de video niet zichtbaar is, wordt de video gepauzeerd met video.pause() en wordt er een ander bericht naar de console gelogd.
+
+<img width="858" alt="Screenshot 2023-04-06 at 12 09 04" src="https://user-images.githubusercontent.com/118122875/230346426-7062b5cd-00c2-4ed2-bcdd-6679132304e6.png">
+
+### API inladen als deze wordt gezien
+
+De animechan api is eigenlijk een lange lijst van anime-quotes die worden opgehaald van een API. Als ik naar beneden scroll en de sectie waar deze API in zit zichtbaar wordt, dan begint de pagina elke 7 seconden nieuwe quotes op te halen. Als de gebruiker verder scrolt en het API-gedeelte niet meer zichtbaar is, stopt de pagina met het ophalen van nieuwe quotes. Ik heb ook een console.log toegevoegd die aangeeft
+
+* Wanneer de sectie in beeld is
+* Wanneer er data wordt opgehaald
+* Wanneer de sectie niet in beeld is.
+
+#### Hoe werkt deze code dan?
+
+1. `dataInterval` is een variabele die ik gebruikt om de interval op te slaan zodat er elke 7 seconden nieuwe gegevens worden opgehaald.
+
+```javascript
+let dataInterval;
+
+```
+
+2. initApiSectionObserver is een functie die de Intersection Observer instelt en initialiseert.
+
+```javascript
+function initApiSectionObserver()
+
+```
+
+* a. apiSection selecteert het derde <section> element binnen het <main> element op de pagina.
+
+```javascript
+const apiSection = document.querySelector("main section:nth-of-type(3)");
+
+```
+
+* b. observerOptions is een object met opties voor de Intersection Observer. Hier is root ingesteld op null, wat betekent dat de observer de gehele pagina in de gaten houdt. rootMargin is ingesteld op "0px", wat betekent dat er geen marge rondom de root is. threshold is ingesteld op 0.1, wat betekent dat de observer een callback uitvoert wanneer 10% van het doel (het API-gedeelte) zichtbaar is.
+
+
+```javascript
+const observerOptions = {
+    root: null,
+    rootMargin: "0px",
+    threshold: 0.1,
+  };
+
+```
+
+* c. observerCallback is de functie die wordt uitgevoerd wanneer het doel (het API-gedeelte) de waarde 0.1 (10% zichtbaar) heeft. Deze functie controleert of de waarde zichtbaar is (entry.isIntersecting) en voert acties uit. Als het doel zichtbaar is en dataInterval niet is ingesteld, haalt het gegevens op van de API en start het een interval om elke 7 seconden nieuwe gegevens op te halen. Als het doel niet zichtbaar is, wordt het interval gestopt.
+
+
+```javascript
+const observerCallback = (entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        // Log een bericht wanneer de API-sectie zichtbaar is
+        console.log("ANIME QUOTES API is zichtbaar in de viewport.");
+
+        if (!dataInterval) {
+          // Haal de data op van de API
+          fetchDataFromApi();
+
+          // Start het interval om elke 7 seconden nieuwe data op te halen
+          dataInterval = setInterval(() => {
+            // Log een bericht wanneer er nieuwe data wordt opgehaald
+            console.log("Nieuwe ANIME QUOTES ophalen...");
+
+            // Reset de animaties
+            restartAnimations();
+
+            // Haal de data op van de API
+            fetchDataFromApi();
+          }, 7000);
+        }
+      } else {
+        // Log een bericht wanneer de API-sectie niet zichtbaar is
+        console.log("ANIME QUOTES API is niet zichtbaar in de viewport.");
+
+        // Stop het interval om nieuwe data op te halen
+        clearInterval(dataInterval);
+        dataInterval = null;
+      }
+    });
+  };
+
+```
+
+* d. observer maakt een nieuwe Intersection Observer met de eerder de zelfde callback-functie en opties als daarvoor.
+
+```javascript
+const observer = new IntersectionObserver(observerCallback, observerOptions);
+
+```
+
+* e. observer.observe(apiSection) start het observeren van het API-gedeelte opnieuw.
+
+```javascript
+observer.observe(apiSection);
+
+```
+
+3. document.addEventListener wacht tot de webpagina volledig is geladen (DOMContentLoaded) en roept vervolgens de initApiSectionObserver functie aan om de Intersection Observer te initialiseren.
+
+```javascript
+document.addEventListener("DOMContentLoaded", function () {
+  // Initialiseer de Intersection Observer
+  initApiSectionObserver();
+});
+
+```
 
 ## Anime `API` animechan
 
